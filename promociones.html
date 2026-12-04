@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promociones y Beneficios | BancoDEX</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+<header class="header-principal"><div class="contenedor-header">
+<div class="logo"><button class="logo-boton" data-pagina="index.html"><img src="Imagenes/Logo.jpg" alt="Logo BancoDEX"></button></div>
+<button class="boton-menu-movil" id="boton-menu-movil" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+<nav class="menu-navegacion" id="menu-principal"><ul>
+<li><button class="boton-ruta" data-pagina="index.html">Inicio</button></li>
+<li><button class="boton-ruta" data-pagina="productos.html">Productos</button></li>
+<li><button class="boton-ruta" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button class="boton-ruta" data-pagina="blog.html">Blog</button></li>
+<li><button class="boton-ruta" data-pagina="contacto.html">Contacto</button></li>
+<li><button class="boton-ruta" data-pagina="agencias.html">Agencias</button></li>
+</ul></nav>
+<div class="botones-acceso">
+<button class="btn-secundario" data-pagina="contacto.html">Hazte Cliente</button>
+<button class="btn-principal" data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div></header>
+
+<div class="barra-anuncios"><marquee behavior="scroll" direction="left" scrollamount="6">
+🎁 ¡Nuevas promociones cada mes! | Cashback, sorteos y beneficios exclusivos para clientes BancoDEX
+</marquee></div>
+
+<section class="banner-pagina"><div class="contenedor-banner-secundario">
+<span class="badge-seguridad">✨ Ofertas del mes</span>
+<h1>Promociones y Beneficios</h1>
+<p>Descuentos, cashback y sorteos pensados para ti.</p>
+</div></section>
+
+<main class="contenedor-principal columna">
+
+<!-- PROMO DESTACADA -->
+<section class="promo-destacada">
+<div class="promo-destacada-texto">
+<span class="badge-promocion-grande">🔥 PROMO ESTRELLA</span>
+<h2>Gana una camioneta 0 Km o S/ 5,000</h2>
+<p>Acumula 1 opción por cada consumo de S/ 150 o más con tus tarjetas BancoDEX. Sorteo el 30 de noviembre.</p>
+<div class="countdown" id="countdown">
+<div class="countdown-item"><span id="cd-dias">00</span><small>Días</small></div>
+<div class="countdown-item"><span id="cd-horas">00</span><small>Horas</small></div>
+<div class="countdown-item"><span id="cd-min">00</span><small>Min</small></div>
+<div class="countdown-item"><span id="cd-seg">00</span><small>Seg</small></div>
+</div>
+<button class="btn-principal btn-grande" data-pagina="productos.html">Participar ahora</button>
+</div>
+<div class="promo-destacada-img">
+<img src="Imagenes/Sorteo.jpg" alt="Sorteo camioneta">
+</div>
+</section>
+
+<!-- GRID DE PROMOS -->
+<section class="seccion-destacados">
+<h2 class="titulo-seccion-animado">Beneficios activos</h2>
+<div class="grid-promos">
+
+<article class="card-promo">
+<div class="promo-ribbon">-50%</div>
+<div class="promo-icono">💳</div>
+<h3>Tarjeta Black</h3>
+<p class="promo-precio"><s>S/ 25</s> <strong>S/ 0</strong> membresía</p>
+<p>Durante el primer año sin mantenimiento. Acceso VIP a salones de aeropuerto.</p>
+<button class="btn-card" data-pagina="tarjetas.html">Solicitar ahora</button>
+</article>
+
+<article class="card-promo">
+<div class="promo-ribbon">CASHBACK</div>
+<div class="promo-icono">🛒</div>
+<h3>5% Cashback Online</h3>
+<p class="promo-precio"><strong>5%</strong> de regreso</p>
+<p>En compras online con tu tarjeta Gold o Black. Tope mensual de S/ 100.</p>
+<button class="btn-card" data-pagina="tarjetas.html">Ver condiciones</button>
+</article>
+
+<article class="card-promo">
+<div class="promo-ribbon">NUEVO</div>
+<div class="promo-icono">🏦</div>
+<h3>Cuenta Sueldo Express</h3>
+<p class="promo-precio"><strong>TREA 4%</strong></p>
+<p>Descuentos exclusivos en restaurantes, cines y supermercados aliados.</p>
+<button class="btn-card" data-pagina="productos.html">Abrir cuenta</button>
+</article>
+
+<article class="card-promo">
+<div class="promo-ribbon">2x1</div>
+<div class="promo-icono">🎬</div>
+<h3>Cine los martes</h3>
+<p class="promo-precio"><strong>2x1</strong> en entradas</p>
+<p>Presentando tu tarjeta BancoDEX en cadenas de cine aliadas.</p>
+<button class="btn-card" data-pagina="productos.html">Ver aliados</button>
+</article>
+
+<article class="card-promo">
+<div class="promo-ribbon">TOP</div>
+<div class="promo-icono">⛽</div>
+<h3>Descuento en grifos</h3>
+<p class="promo-precio"><strong>S/ 0.20</strong> menos por galón</p>
+<p>Paga con tu tarjeta BancoDEX en grifos aliados a nivel nacional.</p>
+<button class="btn-card" data-pagina="productos.html">Conocer más</button>
+</article>
+
+<article class="card-promo">
+<div class="promo-ribbon">EXCLUSIVO</div>
+<div class="promo-icono">✈️</div>
+<h3>Millas de viaje</h3>
+<p class="promo-precio"><strong>2x</strong> puntos por compra</p>
+<p>Acumula el doble de puntos Dex en compras de pasajes y hoteles.</p>
+<button class="btn-card" data-pagina="tarjetas.html">Acumular puntos</button>
+</article>
+
+</div>
+</section>
+
+<!-- TÉRMINOS -->
+<section class="aviso-legal">
+<p><strong>⚠️ Aplican términos y condiciones.</strong> Lee las bases completas de cada promoción antes de participar. Las ofertas son válidas mientras dure el stock o el plazo indicado.</p>
+<button class="btn-secundario" data-pagina="transparencias.html">Ver términos completos</button>
+</section>
+         <!-- ================================================================ -->
+<!-- 🎓 SEM11-T6-ANIDADO: Estructura de Control Anidada (IF-ELSE-IF) -->
+<!-- Determinación de nivel de descuento -->
+<!-- ================================================================ -->
+<section class="seccion-semana11">
+  <h2 class="titulo-semana11">🏆 Nivel de Descuento </h2>
+  <p class="subtitulo-semana11">Estructura anidada: calcula tu nivel según monto, antigüedad y tipo</p>
+  
+  <div class="grid-operadores">
+    <div class="grupo-operador">
+      <label for="anid-monto">Monto de compra (S/):</label>
+      <input type="number" id="anid-monto" placeholder="Ej: 500">
+    </div>
+    <div class="grupo-operador">
+      <label for="anid-antiguedad">Antigüedad (meses):</label>
+      <input type="number" id="anid-antiguedad" placeholder="Ej: 12">
+    </div>
+    <div class="grupo-operador">
+      <label for="anid-tipo">Tipo de cliente:</label>
+      <select id="anid-tipo">
+        <option value="nuevo">Nuevo</option>
+        <option value="regular">Regular</option>
+        <option value="vip">VIP</option>
+      </select>
+    </div>
+  </div>
+  
+  <div class="contenedor-boton-semana11">
+    <button type="button" class="btn-semana11" id="btn-calcular-anidado">
+      🎯 Calcular Nivel
+    </button>
+  </div>
+  
+  <div id="resultado-anidado" class="consola-semana11" hidden></div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM11-T6-ANIDADO -->
+<!-- ================================================================ -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T19: Atributo concatenado - Código de promoción -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-promociones-extra">
+<h2 class="titulo-funcion">🎟️ Generar Código de Promoción</h2>
+<p class="subtitulo-funcion">Concatena atributos para crear un código único</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-generar-codigo">
+🎯 Generar Código de Promoción
+</button>
+<div class="resultado-funcion" id="resultado-t19"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T19 -->
+<!-- ================================================================ -->
+</main>
+
+<footer class="footer-principal"><div class="contenedor-footer">
+<div class="columna-footer"><h3>BancoDex</h3><p>Tu tranquilidad financiera es nuestra prioridad.</p></div>
+<div class="columna-footer"><h4>Navegación</h4><ul>
+<li><button data-pagina="index.html">Inicio</button></li>
+<li><button data-pagina="promociones.html">Promociones</button></li>
+</ul></div>
+<div class="columna-footer"><h4>Contacto</h4><ul>
+<li><button data-pagina="contacto.html">Centro de Ayuda</button></li>
+</ul></div>
+</div>
+<div class="copyright-footer"><p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p></div>
+</footer>
+
+<button class="ayuda-flotante" id="abrir-ayuda" aria-expanded="false" aria-controls="ventana-ayuda">¿Necesitas ayuda?</button>
+<section class="ventana-ayuda" id="ventana-ayuda" role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button class="cerrar-ayuda" id="cerrar-ayuda" aria-label="Cerrar">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p id="datos-navegador"></p>
+<button class="btn-principal" data-pagina="contacto.html">Ir a Contacto</button>
+</section>
+<script src="scrip.js"></script>
+<script src="sem11.js"></script>
+<script src="sem13-grupo3.js"></script>
+</body>
+</html>

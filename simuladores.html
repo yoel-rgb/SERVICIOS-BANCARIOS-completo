@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simuladores Financieros | BancoDEX</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+<header class="header-principal"><div class="contenedor-header">
+<div class="logo"><button class="logo-boton" data-pagina="index.html"><img src="Imagenes/Logo.jpg" alt="Logo BancoDEX"></button></div>
+<button class="boton-menu-movil" id="boton-menu-movil" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+<nav class="menu-navegacion" id="menu-principal"><ul>
+<li><button class="boton-ruta" data-pagina="index.html">Inicio</button></li>
+<li><button class="boton-ruta" data-pagina="productos.html">Productos</button></li>
+<li><button class="boton-ruta" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button class="boton-ruta" data-pagina="blog.html">Blog</button></li>
+<li><button class="boton-ruta" data-pagina="contacto.html">Contacto</button></li>
+<li><button class="boton-ruta" data-pagina="agencias.html">Agencias</button></li>
+</ul></nav>
+<div class="botones-acceso">
+<button class="btn-secundario" data-pagina="contacto.html">Hazte Cliente</button>
+<button class="btn-principal" data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div></header>
+
+<div class="barra-anuncios"><marquee behavior="scroll" direction="left" scrollamount="6">
+🧮 Planifica tus finanzas con nuestros simuladores gratuitos | Cálculos referenciales para ayudarte a decidir
+</marquee></div>
+
+<section class="banner-pagina"><div class="contenedor-banner-secundario">
+<span class="badge-seguridad">📊 Herramientas gratuitas</span>
+<h1>Simuladores Financieros</h1>
+<p>Calcula, proyecta y decide con información clara antes de contratar.</p>
+</div></section>
+
+<main class="contenedor-principal columna">
+
+<!-- SIMULADOR DE AHORRO INTERACTIVO -->
+<section class="simulador-principal">
+<div class="simulador-header">
+<span class="simulador-icono">💰</span>
+<div>
+<h2>Simulador de Ahorro</h2>
+<p>Descubre cuánto podrías ahorrar en el plazo que elijas.</p>
+</div>
+</div>
+
+<form id="simulador-ahorro-form" class="simulador-form">
+<div class="grupo-simulador">
+<label for="sim-monto">Monto mensual (S/)</label>
+<input type="number" id="sim-monto" min="10" step="10" value="150" required>
+</div>
+<div class="grupo-simulador">
+<label for="sim-meses">Plazo (meses)</label>
+<input type="range" id="sim-meses" min="1" max="120" value="12">
+<div class="valor-rango"><span id="sim-meses-valor">12</span> meses</div>
+</div>
+<div class="grupo-simulador">
+<label for="sim-tasa">Tasa de interés anual (%)</label>
+<input type="number" id="sim-tasa" min="0" max="20" step="0.1" value="4" required>
+</div>
+<button type="submit" class="btn-principal btn-grande">Calcular proyección</button>
+</form>
+
+<div class="resultado-simulador" id="resultado-simulador" hidden>
+<div class="resultado-item"><span>Total aportado</span><strong id="res-aportado">S/ 0.00</strong></div>
+<div class="resultado-item destacado"><span>Interés ganado</span><strong id="res-interes">S/ 0.00</strong></div>
+<div class="resultado-item total"><span>Total acumulado</span><strong id="res-total">S/ 0.00</strong></div>
+</div>
+</section>
+
+<!-- GRID DE SIMULADORES -->
+<section class="seccion-destacados">
+<h2 class="titulo-seccion-animado">Más herramientas</h2>
+<div class="grid-simuladores">
+
+<article class="card-simulador">
+<div class="icono-sim">🏠</div>
+<h3>Préstamo Personal</h3>
+<p>Calcula la cuota mensual según el monto y plazo que necesites.</p>
+<button class="btn-card" data-pagina="productos.html">Simular préstamo</button>
+</article>
+
+<article class="card-simulador">
+<div class="icono-sim">🎓</div>
+<h3>Crédito Educativo</h3>
+<p>Proyecta el costo de tus estudios con cuotas flexibles.</p>
+<button class="btn-card" data-pagina="productos.html">Simular crédito</button>
+</article>
+
+<article class="card-simulador">
+<div class="icono-sim">💳</div>
+<h3>Tarjeta de Crédito</h3>
+<p>Conoce cuánto pagarías según tu consumo y número de cuotas.</p>
+<button class="btn-card" data-pagina="tarjetas.html">Ver tarjetas</button>
+</article>
+
+<article class="card-simulador">
+<div class="icono-sim">📈</div>
+<h3>Depósito a Plazo Fijo</h3>
+<p>Calcula el rendimiento de tu dinero a diferentes plazos.</p>
+<button class="btn-card" data-pagina="productos.html">Simular depósito</button>
+</article>
+
+</div>
+</section>
+
+<!-- AVISO LEGAL -->
+<section class="aviso-legal">
+<p><strong>⚠️ Importante:</strong> Los cálculos son <strong>referenciales y educativos</strong>. Las tasas, comisiones y condiciones finales pueden variar según tu perfil crediticio. Consulta siempre las condiciones vigentes antes de contratar.</p>
+</section> 
+
+     <!-- ================================================================ -->
+<!-- 🎓 SEM11-T2-OPERADORES: Operadores Matemáticos -->
+<!-- Adición, sustracción, multiplicación, división, exponencial, incremento y decremento -->
+<!-- ================================================================ -->
+<section class="seccion-semana11">
+  <h2 class="titulo-semana11">🧮 Laboratorio de Operadores Matemáticos</h2>
+  <p class="subtitulo-semana11">Ingresa dos valores y aplica operadores financieros</p>
+  
+  <div class="grid-operadores">
+    <div class="grupo-operador">
+      <label for="op-valor-a">Valor A (S/):</label>
+      <input type="number" id="op-valor-a" value="1000" step="0.01">
+    </div>
+    <div class="grupo-operador">
+      <label for="op-valor-b">Valor B:</label>
+      <input type="number" id="op-valor-b" value="3" step="0.01">
+    </div>
+  </div>
+  
+  <div class="botones-operadores">
+    <button type="button" class="btn-op" data-op="adicion" title="Suma">A + B</button>
+    <button type="button" class="btn-op" data-op="sustraccion" title="Resta">A − B</button>
+    <button type="button" class="btn-op" data-op="multiplicacion" title="Multiplicación">A × B</button>
+    <button type="button" class="btn-op" data-op="division" title="División">A ÷ B</button>
+    <button type="button" class="btn-op" data-op="exponencial" title="Potencia">A ^ B</button>
+    <button type="button" class="btn-op" data-op="incremento" title="Incremento">A++</button>
+    <button type="button" class="btn-op" data-op="decremento" title="Decremento">A--</button>
+  </div>
+  
+  <div id="resultado-operadores" class="consola-semana11" hidden></div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM11-T2-OPERADORES -->
+<!-- ================================================================ -->
+
+      <!-- ================================================================ -->
+<!-- 🎓 SEM12-T8-WHILE: Estructura Repetitiva WHILE -->
+<!-- Cálculo de meses hasta alcanzar una meta -->
+<!-- ================================================================ -->
+<section class="seccion-semana11">
+  <h2 class="titulo-semana11">🎯 Meta de Ahorro </h2>
+  <p class="subtitulo-semana11">Calcula cuántos meses necesitas para llegar a tu meta</p>
+  
+  <div class="grid-operadores">
+    <div class="grupo-operador">
+      <label for="while-meta">Meta de ahorro (S/):</label>
+      <input type="number" id="while-meta" placeholder="Ej: 5000">
+    </div>
+    <div class="grupo-operador">
+      <label for="while-aporte">Aporte mensual (S/):</label>
+      <input type="number" id="while-aporte" placeholder="Ej: 200">
+    </div>
+  </div>
+  
+  <div class="contenedor-boton-semana11">
+    <button type="button" class="btn-semana11" id="btn-calcular-meses">
+      ⏳ Calcular Meses
+    </button>
+  </div>
+  
+  <div id="resultado-while" class="consola-semana11" hidden></div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM12-T8-WHILE -->
+<!-- ================================================================ -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T17: hasAttribute() - Verificación de campos -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-simuladores-extra">
+<h2 class="titulo-funcion">❓ Verificación de Campos (hasAttribute)</h2>
+<p class="subtitulo-funcion">Verifica si los campos tienen atributos específicos</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-verificar-campos">
+🔍 Verificar Campos del Formulario
+</button>
+<div class="resultado-funcion" id="resultado-t17"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T17 -->
+<!-- ================================================================ -->
+</main>
+
+<footer class="footer-principal"><div class="contenedor-footer">
+<div class="columna-footer"><h3>BancoDex</h3><p>Tu tranquilidad financiera es nuestra prioridad.</p></div>
+<div class="columna-footer"><h4>Navegación</h4><ul>
+<li><button data-pagina="index.html">Inicio</button></li>
+<li><button data-pagina="productos.html">Productos</button></li>
+</ul></div>
+<div class="columna-footer"><h4>Contacto</h4><ul>
+<li><button data-pagina="contacto.html">Centro de Ayuda</button></li>
+</ul></div>
+</div>
+<div class="copyright-footer"><p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p></div>
+</footer>
+
+<button class="ayuda-flotante" id="abrir-ayuda" aria-expanded="false" aria-controls="ventana-ayuda">¿Necesitas ayuda?</button>
+<section class="ventana-ayuda" id="ventana-ayuda" role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button class="cerrar-ayuda" id="cerrar-ayuda" aria-label="Cerrar">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p id="datos-navegador"></p>
+<button class="btn-principal" data-pagina="contacto.html">Ir a Contacto</button>
+</section>
+<script src="scrip.js"></script>
+<script src="sem11.js"></script>
+<script src="sem12.js"></script>
+<script src="sem13-grupo3.js"></script>
+</body>
+</html>

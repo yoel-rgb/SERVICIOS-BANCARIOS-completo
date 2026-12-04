@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gestión de Productos - BancoDex</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+
+<!-- ENCABEZADO -->
+<header class="header-principal">
+<div class="contenedor-header">
+<div class="logo">
+<button type="button" class="logo-boton" data-pagina="index.html" aria-label="Ir al inicio">
+<img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+</button>
+</div>
+<button type="button" class="boton-menu-movil" id="boton-menu-movil" aria-expanded="false" aria-controls="menu-principal">
+☰ <span>Menú</span>
+</button>
+<nav class="menu-navegacion" id="menu-principal">
+<ul>
+<li><button type="button" class="boton-ruta" data-pagina="index.html">Inicio</button></li>
+<li><button type="button" class="boton-ruta" data-pagina="productos.html">Productos &amp; Servicios</button></li>
+<li><button type="button" class="boton-ruta" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" class="boton-ruta" data-pagina="blog.html">Blog Financiero</button></li>
+<li><button type="button" class="boton-ruta" data-pagina="contacto.html">Contacto</button></li>
+<li><button type="button" class="boton-ruta" data-pagina="agencias.html">Agencias</button></li>
+</ul>
+</nav>
+<div class="botones-acceso">
+<button type="button" class="btn-secundario" data-pagina="contacto.html">Hazte Cliente</button>
+<button type="button" class="btn-principal" data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div>
+</header>
+
+<!-- BARRA DE ANUNCIOS -->
+<div class="barra-anuncios">
+<marquee behavior="scroll" direction="left" scrollamount="6">
+🏦 Panel de Administración BancoDex - Gestiona los productos financieros del banco
+</marquee>
+</div>
+
+<!-- BANNER -->
+<section class="banner-pagina">
+<div class="contenedor-banner-secundario">
+<h1>🏦 Gestión de Productos</h1>
+<p>Administra los productos financieros del banco: Insertar, Buscar, Editar, Eliminar, Ordenar y Mostrar</p>
+</div>
+</section>
+
+<!-- MAIN: SOLO LAS 6 OPERACIONES -->
+<main class="contenedor-principal">
+
+<!-- 1. INSERTAR -->
+<section class="seccion-funcion-bancaria seccion-gestion-extra">
+<h2 class="titulo-funcion">1️⃣ Insertar Producto</h2>
+<p class="subtitulo-funcion">Agrega un nuevo producto financiero al catálogo</p>
+<div class="panel-funcion">
+<div class="grupo-input-funcion">
+<input type="number" id="inp-id" placeholder="ID (Ej: 5)">
+<input type="text" id="inp-nombre" placeholder="Nombre del producto">
+<input type="number" id="inp-tasa" placeholder="Tasa % (Ej: 5.5)" step="0.1">
+<select id="inp-tipo">
+<option value="">-- Selecciona Tipo --</option>
+<option value="Ahorro">Ahorro</option>
+<option value="Crédito">Crédito</option>
+<option value="Tarjeta">Tarjeta</option>
+</select>
+</div>
+<button type="button" class="btn-funcion-bancaria" id="btn-insertar">➕ Insertar Producto</button>
+</div>
+</section>
+
+<!-- 2. BUSCAR -->
+<section class="seccion-funcion-bancaria seccion-gestion-extra">
+<h2 class="titulo-funcion">2️⃣ Buscar Producto</h2>
+<p class="subtitulo-funcion">Busca un producto por su ID</p>
+<div class="panel-funcion">
+<div class="grupo-input-funcion">
+<input type="number" id="inp-buscar" placeholder="ID a buscar">
+</div>
+<button type="button" class="btn-funcion-bancaria" id="btn-buscar">🔍 Buscar</button>
+</div>
+</section>
+
+<!-- 3. EDITAR -->
+<section class="seccion-funcion-bancaria seccion-gestion-extra">
+<h2 class="titulo-funcion">3️⃣ Editar Producto</h2>
+<p class="subtitulo-funcion">Modifica la tasa de un producto existente</p>
+<div class="panel-funcion">
+<div class="grupo-input-funcion">
+<input type="number" id="inp-editar-id" placeholder="ID del producto">
+<input type="number" id="inp-editar-tasa" placeholder="Nueva tasa %" step="0.1">
+</div>
+<button type="button" class="btn-funcion-bancaria" id="btn-editar">✏️ Editar Tasa</button>
+</div>
+</section>
+
+<!-- 4. ELIMINAR -->
+<section class="seccion-funcion-bancaria seccion-gestion-extra">
+<h2 class="titulo-funcion">4️⃣ Eliminar Producto</h2>
+<p class="subtitulo-funcion">Elimina un producto del catálogo</p>
+<div class="panel-funcion">
+<div class="grupo-input-funcion">
+<input type="number" id="inp-eliminar" placeholder="ID a eliminar">
+</div>
+<button type="button" class="btn-funcion-bancaria" id="btn-eliminar">🗑️ Eliminar</button>
+</div>
+</section>
+
+<!-- 5. ORDENAR -->
+<section class="seccion-funcion-bancaria seccion-gestion-extra">
+<h2 class="titulo-funcion">5️⃣ Ordenar Productos</h2>
+<p class="subtitulo-funcion">Ordena los productos por tasa</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-ordenar">📊 Ordenar por Tasa (Ascendente)</button>
+</div>
+</section>
+
+<!-- 6. MOSTRAR -->
+<section class="seccion-funcion-bancaria seccion-gestion-extra">
+<h2 class="titulo-funcion">6️⃣ Mostrar Productos</h2>
+<p class="subtitulo-funcion">Muestra todos los productos del catálogo en la tabla 2D</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-mostrar">📋 Mostrar Todos los Productos</button>
+</div>
+</section>
+
+</main>
+<!-- ========== FIN MAIN ========== -->
+
+<!-- TABLA 2D: FUERA DEL MAIN (abajo y centrada) -->
+<section class="seccion-funcion-bancaria seccion-gestion-tabla">
+<h2 class="titulo-funcion">📊 Tabla 2D de Productos</h2>
+<p class="subtitulo-funcion">Resultado de las operaciones en formato tabla</p>
+<div class="panel-funcion">
+<div class="contenedor-tabla-gestion">
+<table class="tabla-2d" id="tabla-resultado"></table>
+</div>
+</div>
+</section>
+<!-- ========== FIN TABLA ========== -->
+
+<!-- FOOTER -->
+<footer class="footer-principal">
+<div class="contenedor-footer">
+<div class="columna-footer">
+<h3>BancoDex</h3>
+<p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+</div>
+<div class="columna-footer">
+<h4>Navegación</h4>
+<ul>
+<li><button type="button" data-pagina="index.html">Inicio</button></li>
+<li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+<li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+</ul>
+</div>
+<div class="columna-footer">
+<h4>Contacto</h4>
+<ul>
+<li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+<li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+<li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+</ul>
+</div>
+<div class="columna-footer">
+<h4>Legal</h4>
+<ul>
+<li><button type="button" data-pagina="transparencias.html">Términos y Condiciones</button></li>
+<li><button type="button" data-pagina="transparencias.html">Política de Privacidad</button></li>
+</ul>
+</div>
+</div>
+<div class="copyright-footer">
+<p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<!-- Ventana flotante de ayuda -->
+<button type="button" class="ayuda-flotante" id="abrir-ayuda" aria-expanded="false" aria-controls="ventana-ayuda">
+¿Necesitas ayuda?
+</button>
+<section class="ventana-ayuda" id="ventana-ayuda" role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button type="button" class="cerrar-ayuda" id="cerrar-ayuda" aria-label="Cerrar ventana">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p>¿Tienes dudas sobre tus productos o trámites?</p>
+<p id="datos-navegador"></p>
+<button type="button" class="btn-principal" data-pagina="contacto.html">Ir a Contacto</button>
+</section>
+
+<!-- Scripts -->
+<script src="scrip.js"></script>
+<script src="gestion.js"></script>
+</body>
+</html>

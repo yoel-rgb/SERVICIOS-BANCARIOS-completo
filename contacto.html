@@ -1,0 +1,300 @@
+<html>
+    <head>
+        <title>Contacto</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="Css.css">
+    </head>
+    <body>
+        
+        
+        <!--Menu de navegacion -->
+        <header class="header-principal">
+            <div class="contenedor-header">
+                <!-- Logo -->
+                <div class="logo">
+                    <button type="button" class="logo-boton" data-pagina="index.html"
+                            aria-label="Ir al inicio">
+                        <img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+                    </button>
+                </div>
+
+                <button type="button" class="boton-menu-movil"
+                        id="boton-menu-movil"
+                        aria-expanded="false"
+                        aria-controls="menu-principal">
+                    ☰ <span>Menú</span>
+                </button>
+
+                <!-- Menu de opciones -->
+                <nav class="menu-navegacion" id="menu-principal">
+                    <ul>
+                        <li><button type="button" class="boton-ruta activo"
+                                    data-pagina="index.html" aria-current="page">Inicio</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="productos.html">Productos &amp; Servicios</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="nosotros.html">Nosotros</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="blog.html">Blog Financiero</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="contacto.html">Contacto</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="agencias.html">Agencias</button></li>
+                    </ul>
+                </nav>
+
+                <!-- Botones de control e ingreso -->
+                <div class="botones-acceso">
+                    <button type="button" class="btn-secundario"
+                            data-pagina="contacto.html">Hazte Cliente</button>
+                    <button type="button" class="btn-principal"
+                            data-pagina="banca.html">Banca por Internet</button>
+                </div>
+            </div>
+        </header>
+        
+        <!-- BANNER NOTICIAS -->
+        <div class="barra-anuncios">
+            <marquee behavior="scroll" direction="left" scrollamount="6">
+               📞 Central de Atención 24/7: Comunícate con nosotros al (01) 619-1000 para consultas o bloqueos de tarjeta | Escríbenos a contacto@bancodex.com.pe
+            </marquee>
+        </div>
+        <!-- BANNER SECUNDARIO -->
+        <section class="banner-pagina">
+            <div class="contenedor-banner-secundario">
+                <h1>Centro de Atención y Contacto</h1>
+                <p>Estamos aquí para ayudarte. Envíanos tu mensaje o contáctanos por nuestros canales oficiales.</p>
+            </div>
+        </section>
+        
+        <!-- Principal -->
+        <main class="contenedor-principal">
+            <div class="contenedor-contacto">
+
+                <!-- Información de Contacto -->
+                <section class="info-contacto">
+                    <h2>Canales de Atención</h2>
+                    <p>Elige el medio que mejor se acomode a tus necesidades:</p>
+
+                    <div class="tarjeta-info">
+                        <h4>Banca Telefónica</h4>
+                        <p><strong>(01) 619-1000</strong></p>
+                        <p>Atención 24/7 para bloqueos y consultas.</p>
+                    </div>
+
+                    <div class="tarjeta-info">
+                        <h4>Correo Electrónico</h4>
+                        <p><strong>contacto@mibanco.com.pe</strong></p>
+                        <p>Respuesta en un máximo de 24 horas hábiles.</p>
+                    </div>
+
+                    <div class="tarjeta-info">
+                        <h4>Oficina Principal</h4>
+                        <p>Av. Financiera 456, Centro Financiero</p>
+                        <p>Lunes a Viernes: 9:00 a.m. - 6:00 p.m.</p>
+                    </div>
+                </section>
+
+                <!-- Formulario -->
+                <section class="seccion-formulario-contacto">
+                    <h2>Envíanos un mensaje</h2>
+                    <form action="#" method="POST" class="form-contacto">
+
+                        <div class="grupo-input">
+                            <label for="nombre">Nombre Completo *</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="email">Correo Electrónico *</label>
+                            <input type="email" id="email" name="email" placeholder="ejemplo@correo.com" required>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="tipo-consulta">Tipo de Consulta *</label>
+                            <select id="tipo-consulta" name="tipo-consulta" required>
+                                <option value="" disabled selected>Selecciona una opción</option>
+                                <option value="productos">Información sobre Productos</option>
+                                <option value="reclamo">Reclamos / Quejas</option>
+                                <option value="soporte">Soporte Banca por Internet</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="grupo-input">
+                            <label for="mensaje">Mensaje *</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu consulta detalladamente..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-enviar-contacto">Enviar Consulta</button>
+                    </form>
+                </section>
+
+            </div>
+            
+            <!-- ================================================================ -->
+<!-- 🎓 SEM12-T9-SWITCH: Estructura SWITCH-CASE -->
+<!-- Selector de departamento de atención -->
+<!-- ================================================================ -->
+<section class="seccion-semana11">
+  <h2 class="titulo-semana11">📞 Directorio de Atención </h2>
+  <p class="subtitulo-semana11">Selecciona un departamento para ver su extensión</p>
+  
+  <div class="grupo-operador">
+    <label for="switch-departamento">Selecciona el área:</label>
+    <select id="switch-departamento">
+      <option value="">-- Elige una opción --</option>
+      <option value="ventas">Ventas y Productos</option>
+      <option value="soporte">Soporte Técnico</option>
+      <option value="reclamos">Libro de Reclamaciones</option>
+      <option value="vip">Atención VIP / Black</option>
+    </select>
+  </div>
+  
+  <div class="contenedor-boton-semana11">
+    <button type="button" class="btn-semana11" id="btn-buscar-area">
+      🔍 Buscar Extensión
+    </button>
+  </div>
+  
+  <div id="resultado-switch" class="consola-semana11" hidden></div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM12-T9-SWITCH -->
+<!-- ================================================================ -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T13: Formulario inteligente (Enlace + Botón + Etiqueta) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-contacto-extra">
+<h2 class="titulo-funcion">📞 Formulario de Contacto Inteligente</h2>
+<p class="subtitulo-funcion">Interacción con enlaces, botones y etiquetas de texto</p>
+<div class="panel-funcion">
+<p class="instruccion-funcion">👆 Haz clic en los botones para ver la interacción</p>
+<div class="grupo-botones-contacto">
+<button type="button" class="btn-funcion-bancaria btn-sm" id="btn-cambiar-etiqueta">
+📝 Cambiar Etiqueta
+</button>
+<button type="button" class="btn-funcion-bancaria btn-sm" id="btn-cambiar-enlace">
+🔗 Cambiar Enlace
+</button>
+<button type="button" class="btn-funcion-bancaria btn-sm" id="btn-cambiar-boton">
+🎯 Cambiar Botón
+</button>
+</div>
+<div class="resultado-funcion" id="resultado-t13"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T13 -->
+<!-- ================================================================ -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T16: setAttribute() - Validación de campos -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-contacto-extra">
+<h2 class="titulo-funcion">✅ Validación de Campos (setAttribute)</h2>
+<p class="subtitulo-funcion">Establece atributos dinámicamente en los campos</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-validar-campos">
+🔒 Validar Campos Obligatorios
+</button>
+<button type="button" class="btn-funcion-bancaria" id="btn-quitar-validacion">
+🔓 Quitar Validación
+</button>
+<div class="resultado-funcion" id="resultado-t16"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T16 -->
+<!-- ================================================================ -->
+        </main>
+        
+        
+        <!-- --- FOOTER --- -->
+        <footer class="footer-principal">
+            <div class="contenedor-footer">
+
+                <div class="columna-footer">
+                    <h3>MiBanco</h3>
+                    <p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+                </div>
+
+                <!-- Columna 2 -->
+                <div class="columna-footer">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><button type="button" data-pagina="index.html">Inicio</button></li>
+                        <li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+                        <li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+                        <li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3 -->
+                <div class="columna-footer">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+                        <li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+                        <li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4 -->
+                <div class="columna-footer">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li>
+                            <button type="button" data-pagina="contacto.html">
+                                Términos y Condiciones
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" data-pagina="contacto.html">
+                                Política de Privacidad
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="copyright-footer">
+                <p>&copy; 2026 BancoDex. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+           
+                
+        </footer>
+        
+        <!-- MEJORA TERCERA ENTREGA: ventana flotante de ayuda -->
+        <button type="button" class="ayuda-flotante" id="abrir-ayuda"
+                aria-expanded="false" aria-controls="ventana-ayuda">
+            ¿Necesitas ayuda?
+        </button>
+
+        <section class="ventana-ayuda" id="ventana-ayuda"
+                 role="dialog" aria-labelledby="titulo-ayuda" hidden>
+            <button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+                    aria-label="Cerrar ventana">×</button>
+            <h2 id="titulo-ayuda">Atención al Cliente</h2>
+            <p>¿Tienes dudas sobre tus productos o trámites?</p>
+            <p id="datos-navegador"></p>
+            <button type="button" class="btn-principal" data-pagina="contacto.html">
+                Ir a Contacto
+            </button>
+        </section>
+
+
+        <script src="scrip.js"></script>
+        <script src="sem12.js"></script>
+        <script src="sem13.js"></script>
+        <script src="sem13-grupo3.js"></script>
+
+    </body>
+</html>

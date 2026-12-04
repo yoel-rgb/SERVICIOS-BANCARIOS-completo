@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agencias y Cajeros - BancoDex</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+<!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+<header class="header-principal">
+<div class="contenedor-header">
+<!-- Logo -->
+<div class="logo">
+<button type="button" class="logo-boton" data-pagina="index.html"
+aria-label="Ir al inicio">
+<img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+</button>
+</div>
+<button type="button" class="boton-menu-movil"
+id="boton-menu-movil"
+aria-expanded="false"
+aria-controls="menu-principal">
+☰ <span>Menú</span>
+</button>
+<!-- Menu de opciones -->
+<nav class="menu-navegacion" id="menu-principal">
+<ul>
+<li><button type="button" class="boton-ruta"
+data-pagina="index.html">Inicio</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="productos.html">Productos &amp; Servicios</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="blog.html">Blog Financiero</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="contacto.html">Contacto</button></li>
+<li><button type="button" class="boton-ruta activo"
+data-pagina="agencias.html" aria-current="page">Agencias</button></li>
+</ul>
+</nav>
+<!-- Botones de control e ingreso -->
+<div class="botones-acceso">
+<button type="button" class="btn-secundario"
+data-pagina="contacto.html">Hazte Cliente</button>
+<button type="button" class="btn-principal"
+data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div>
+</header>
+<!-- BARRA DE ANUNCIOS -->
+<div class="barra-anuncios">
+<marquee behavior="scroll" direction="left" scrollamount="6">
+📍 Red Nacional BancoDex: Encuentra nuestras oficinas principales y red de cajeros automáticos en todo el país. Atención presencial de Lunes a Viernes de 9:00 am a 6:00 pm.
+</marquee>
+</div>
+<!-- BANNER SECUNDARIO -->
+<section class="banner-pagina">
+<div class="contenedor-banner-secundario">
+<h1>Agencias en el país</h1>
+<p>Puedes encontrarnos en cualquiera de nuestras sedes.</p>
+</div>
+</section>
+
+<!-- ========== MAIN: SOLO AGENCIAS Y MAPA ========== -->
+<main class="contenedor-principal">
+<section class="seccion-destacados">
+<h2>Nuestra Red de Agencias y Cajeros</h2>
+<p>Aunque somos un neobanco 100% digital, contamos con puntos de atención presencial y cajeros aliados para tus operaciones físicas.</p>
+<!-- LISTADO DE AGENCIAS -->
+<div class="grid-tarjetas margen-superior">
+<article class="card-producto">
+<h3>Sede Central - Arequipa</h3>
+<p><strong>Dirección:</strong> Av. Ejército 710, Yanahuara, Arequipa</p>
+<p><strong>Horario:</strong> Lun - Vie: 9:00 hrs - 18:00 hrs</p>
+<p><strong>Servicios:</strong> Atención preferencial, caja, orientación de trámites y cajero automático 24 horas.</p>
+</article>
+<article class="card-producto">
+<h3>Agencia Financiera - Lima</h3>
+<p><strong>Dirección:</strong> Av. Javier Prado Este 450, San Isidro, Lima</p>
+<p><strong>Horario:</strong> Lun - Vie: 9:00 hrs - 18:00 hrs</p>
+<p><strong>Servicios:</strong> Asesoría corporativa, plataforma comercial y depósitos masivos.</p>
+</article>
+<article class="card-producto">
+<h3>Red de Cajeros Aliados</h3>
+<p><strong>Ubicaciones:</strong> Centros comerciales, supermercados y grifos autorizados a nivel nacional.</p>
+<p><strong>Horario:</strong> Disponible 24/7</p>
+<p><strong>Servicios:</strong> Retiros sin tarjeta, consulta de saldos y cambio de clave PIN.</p>
+</article>
+</div>
+<!-- Sección de Ubicación de la Sede Principal -->
+<section class="seccion-mapa">
+<h2>Ubicación de nuestra Sede Principal</h2>
+<p class="texto-mapa-inferior">Visítanos en nuestra oficina principal o comunícate con nuestros asesores en línea.</p>
+<div class="contenedor-mapa">
+<iframe
+class="mapa-iframe iframe-limpio"
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d44258.65603879192!2d-71.54665091892736!3d-16.410365868309572!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91424a59ffae2999%3A0xc419f49d1f9cd270!2sPlaza%20de%20Armas%20de%20Arequipa!5e1!3m2!1ses-419!2spe!4v1792092963102!5m2!1ses-419!2spe"
+allowfullscreen=""
+loading="lazy"
+referrerpolicy="strict-origin-when-cross-origin">
+</iframe>
+</div>
+</section>
+</section>
+</main>
+<!-- ========== FIN MAIN ========== -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T12: Marcar Sucursal Premium (nextElementSibling + fondo negro) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-agencias-extra">
+<h2 class="titulo-funcion">💎 Marcar Sucursal Premium</h2>
+<p class="subtitulo-funcion">Doble clic en una agencia para marcarla como sucursal premium</p>
+<div class="panel-funcion">
+<p class="instruccion-funcion">👆 Haz DOBLE CLIC en: Sede Central, Agencia Financiera o Red de Cajeros</p>
+<div class="resultado-funcion" id="resultado-t12"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T12 -->
+<!-- ================================================================ -->
+
+<!-- --- FOOTER --- -->
+<footer class="footer-principal">
+<div class="contenedor-footer">
+<!-- Columna 1 -->
+<div class="columna-footer">
+<h3>BancoDex</h3>
+<p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+</div>
+<!-- Columna 2 -->
+<div class="columna-footer">
+<h4>Navegación</h4>
+<ul>
+<li><button type="button" data-pagina="index.html">Inicio</button></li>
+<li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+<li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+</ul>
+</div>
+<!-- Columna 3 -->
+<div class="columna-footer">
+<h4>Contacto</h4>
+<ul>
+<li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+<li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+<li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+</ul>
+</div>
+<!-- Columna 4 -->
+<div class="columna-footer">
+<h4>Legal</h4>
+<ul>
+<li>
+<button type="button" data-pagina="contacto.html">
+Términos y Condiciones
+</button>
+</li>
+<li>
+<button type="button" data-pagina="contacto.html">
+Política de Privacidad
+</button>
+</li>
+</ul>
+</div>
+</div>
+<!-- Copyright -->
+<div class="copyright-footer">
+<p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<!-- Ventana flotante de ayuda -->
+<button type="button" class="ayuda-flotante" id="abrir-ayuda"
+aria-expanded="false" aria-controls="ventana-ayuda">
+¿Necesitas ayuda?
+</button>
+<section class="ventana-ayuda" id="ventana-ayuda"
+role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+aria-label="Cerrar ventana">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p>¿Tienes dudas sobre tus productos o trámites?</p>
+<p id="datos-navegador"></p>
+<button type="button" class="btn-principal" data-pagina="contacto.html">
+Ir a Contacto
+</button>
+</section>
+
+<!-- Scripts del proyecto -->
+<script src="scrip.js"></script>
+<script src="sem13-grupo2.js"></script>
+</body>
+</html>

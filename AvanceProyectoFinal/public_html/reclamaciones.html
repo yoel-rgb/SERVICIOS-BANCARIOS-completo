@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Libro de Reclamaciones - BancoDex</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+<!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+<header class="header-principal">
+<div class="contenedor-header">
+<!-- Logo -->
+<div class="logo">
+<button type="button" class="logo-boton" data-pagina="index.html"
+aria-label="Ir al inicio">
+<img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+</button>
+</div>
+<button type="button" class="boton-menu-movil"
+id="boton-menu-movil"
+aria-expanded="false"
+aria-controls="menu-principal">
+☰ <span>Menú</span>
+</button>
+<!-- Menu de opciones -->
+<nav class="menu-navegacion" id="menu-principal">
+<ul>
+<li><button type="button" class="boton-ruta"
+data-pagina="index.html">Inicio</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="productos.html">Productos &amp; Servicios</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="blog.html">Blog Financiero</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="contacto.html">Contacto</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="agencias.html">Agencias</button></li>
+</ul>
+</nav>
+<!-- Botones de control e ingreso -->
+<div class="botones-acceso">
+<button type="button" class="btn-secundario"
+data-pagina="contacto.html">Hazte Cliente</button>
+<button type="button" class="btn-principal"
+data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div>
+</header>
+<!-- BARRA DE ANUNCIOS -->
+<div class="barra-anuncios">
+<marquee behavior="scroll" direction="left" scrollamount="6">
+Libro de Reclamaciones Virtual - Conforme a las normas de protección y defensa del consumidor. Respuestas en un plazo máximo de 15 días hábiles.
+</marquee>
+</div>
+
+<!-- ========== MAIN: SOLO FORMULARIO DE RECLAMACIONES ========== -->
+<main class="contenedor-principal">
+<section class="seccion-destacados seccion-reclamaciones">
+<h2 class="titulo-reclamaciones-animado" style="color: #A32A2A; text-transform: uppercase; letter-spacing: 2px;">Libro de Reclamaciones Virtual</h2>
+<p class="subtitulo-reclamaciones">Conforme a lo establecido en el Código de Protección y Defensa del Consumidor, ponemos a tu disposición nuestro Libro de Reclamaciones.</p>
+
+<!-- Grid de Pasos -->
+<div class="grid-pasos-reclamaciones">
+<div class="card-paso">
+<div class="numero-paso">1</div>
+<h3>Identifícate</h3>
+<p>Completa tus datos personales para poder contactarte.</p>
+</div>
+<div class="card-paso">
+<div class="numero-paso">2</div>
+<h3>Describe tu caso</h3>
+<p>Cuéntanos qué sucedió con el mayor detalle posible.</p>
+</div>
+<div class="card-paso">
+<div class="numero-paso">3</div>
+<h3>Recibe respuesta</h3>
+<p>Te responderemos en un máximo de 15 días hábiles.</p>
+</div>
+</div>
+
+<!-- FORMULARIO DE RECLAMACIONES -->
+<form action="#" method="post" class="form-reclamaciones">
+<h3>1. Identificación del Consumidor Reclamante</h3>
+<label for="nombre">Nombre Completo:</label>
+<input type="text" id="nombre" name="nombre" required placeholder="Ej. Juan Pérez">
+<label for="tipo-doc">Tipo de Documento:</label>
+<select id="tipo-doc" name="tipo-doc" required>
+<option value="dni">DNI</option>
+<option value="ce">Carnet de Extranjería</option>
+<option value="pasaporte">Pasaporte</option>
+<option value="ruc">RUC</option>
+</select>
+<label for="num-doc">Número de Documento:</label>
+<input type="text" id="num-doc" name="num-doc" required placeholder="12345678">
+<label for="email">Correo Electrónico:</label>
+<input type="email" id="email" name="email" required placeholder="correo@ejemplo.com">
+<label for="telefono">Teléfono / Celular:</label>
+<input type="tel" id="telefono" name="telefono" required placeholder="987654321">
+
+<h3>2. Detalle del Reclamo o Queja</h3>
+<label for="tipo-solicitud">Tipo de Registro:</label>
+<select id="tipo-solicitud" name="tipo-solicitud" required>
+<option value="reclamo">Reclamo (Disconformidad con productos o servicios)</option>
+<option value="queja">Queja (Malestar con la atención al público)</option>
+</select>
+<label for="producto-asociado">Producto o Servicio contratado:</label>
+<select id="producto-asociado" name="producto-asociado">
+<option value="cuenta">Cuenta de Ahorros / Corriente</option>
+<option value="tarjeta">Tarjeta de Crédito / Débito</option>
+<option value="prestamo">Préstamo / Crédito</option>
+<option value="app">Aplicación Móvil / Banca por Internet</option>
+<option value="otro">Otro</option>
+</select>
+<label for="monto">Monto Reclamado (opcional):</label>
+<input type="number" id="monto" name="monto" placeholder="S/ 0.00" step="0.01">
+<label for="detalle">Detalle del Reclamo o Queja:</label>
+<textarea id="detalle" name="detalle" rows="5" required placeholder="Describe lo sucedido de manera clara y detallada..."></textarea>
+<label for="pedido">Pedido / Solución esperada:</label>
+<textarea id="pedido" name="pedido" rows="3" required placeholder="Indica qué solución o respuesta esperas recibir..."></textarea>
+
+<div class="grupo-checkbox">
+<input type="checkbox" id="terminos" name="terminos" required>
+<label for="terminos">Declaro que los datos consignados son correctos y acepto la política de tratamiento de datos.</label>
+</div>
+<button type="submit" class="btn-primario btn-enviar-reclamacion">Enviar Reclamación</button>
+</form>
+</section>
+</main>
+<!-- ========== FIN MAIN ========== -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T14: Tipo de Reclamo Seleccionado -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-reclamaciones-extra">
+<h2 class="titulo-funcion">📋 Tipo de Reclamo Seleccionado</h2>
+<p class="subtitulo-funcion">Obtiene el valor seleccionado del formulario</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-ver-seleccion">
+🔍 Ver Selección Actual
+</button>
+<div class="resultado-funcion" id="resultado-t14"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T14 -->
+<!-- ================================================================ -->
+
+<!-- --- FOOTER --- -->
+<footer class="footer-principal">
+<div class="contenedor-footer">
+<div class="columna-footer">
+<h3>BancoDex</h3>
+<p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+</div>
+<div class="columna-footer">
+<h4>Navegación</h4>
+<ul>
+<li><button type="button" data-pagina="index.html">Inicio</button></li>
+<li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+<li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+</ul>
+</div>
+<div class="columna-footer">
+<h4>Contacto</h4>
+<ul>
+<li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+<li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+<li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+</ul>
+</div>
+<div class="columna-footer">
+<h4>Legal</h4>
+<ul>
+<li>
+<button type="button" data-pagina="contacto.html">
+Términos y Condiciones
+</button>
+</li>
+<li>
+<button type="button" data-pagina="contacto.html">
+Política de Privacidad
+</button>
+</li>
+</ul>
+</div>
+</div>
+<div class="copyright-footer">
+<p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<!-- Ventana flotante de ayuda -->
+<button type="button" class="ayuda-flotante" id="abrir-ayuda"
+aria-expanded="false" aria-controls="ventana-ayuda">
+¿Necesitas ayuda?
+</button>
+<section class="ventana-ayuda" id="ventana-ayuda"
+role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+aria-label="Cerrar ventana">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p>¿Tienes dudas sobre tus productos o trámites?</p>
+<p id="datos-navegador"></p>
+<button type="button" class="btn-principal" data-pagina="contacto.html">
+Ir a Contacto
+</button>
+</section>
+
+<!-- Scripts del proyecto -->
+<script src="scrip.js"></script>
+<script src="sem13-grupo3.js"></script>
+</body>
+</html>

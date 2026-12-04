@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Productos y Servicios - BancoDex</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+<!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+<header class="header-principal">
+<div class="contenedor-header">
+<!-- Logo -->
+<div class="logo">
+<button type="button" class="logo-boton" data-pagina="index.html"
+aria-label="Ir al inicio">
+<img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+</button>
+</div>
+<button type="button" class="boton-menu-movil"
+id="boton-menu-movil"
+aria-expanded="false"
+aria-controls="menu-principal">
+☰ <span>Menú</span>
+</button>
+<!-- Menu de opciones -->
+<nav class="menu-navegacion" id="menu-principal">
+<ul>
+<li><button type="button" class="boton-ruta"
+data-pagina="index.html">Inicio</button></li>
+<li><button type="button" class="boton-ruta activo"
+data-pagina="productos.html" aria-current="page">Productos &amp; Servicios</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="blog.html">Blog Financiero</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="contacto.html">Contacto</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="agencias.html">Agencias</button></li>
+</ul>
+</nav>
+<!-- Botones de control e ingreso -->
+<div class="botones-acceso">
+<button type="button" class="btn-secundario"
+data-pagina="contacto.html">Hazte Cliente</button>
+<button type="button" class="btn-principal"
+data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div>
+</header>
+<!-- BARRA DE ANUNCIOS -->
+<div class="barra-anuncios">
+<marquee behavior="scroll" direction="left" scrollamount="6">
+📈 Conoce nuestros Depósitos a Plazo Fijo con TCEA preferencial de hasta 8.5% anual | Simula tus préstamos personales en línea con aprobación inmediata.
+</marquee>
+</div>
+<!-- BANNER SECUNDARIO -->
+<section class="banner-pagina">
+<div class="contenedor-banner-secundario">
+<h1>Nuestros Productos Financieros</h1>
+<p>Encuentra la solución ideal para hacer crecer tus ahorros o financiar tus proyectos.</p>
+</div>
+</section>
+
+<!-- ========== MAIN: SOLO TABLA DE PRODUCTOS ========== -->
+<main class="contenedor-principal">
+<section class="seccion-tabla">
+<h2>Comparativa de Cuentas y Tasas (TREA / TCEA)</h2>
+<p class="subtitulo-seccion">Compara los beneficios de nuestras cuentas principales antes de solicitar la tuya.</p>
+<div class="contenedor-tabla">
+<table class="tabla-productos">
+<thead>
+<tr>
+<th>Producto</th>
+<th>Tasa Interés (TREA)</th>
+<th>Mantenimiento</th>
+<th>Beneficio Principal</th>
+<th>Acción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cuenta Ahorro Fijo</strong></td>
+<td>
+<span class="badge-tasa" style="background-color: #FFD700; color: #5c0017; border: 2px dashed #A32A2A;">
+6.50% ⭐
+</span>
+</td>
+<td>S/ 0.00</td>
+<td>Cero comisiones por operaciones interplaza.</td>
+<td>
+<button type="button" class="btn-tabla" data-pagina="contacto.html">
+Abrir Cuenta
+</button>
+</td>
+</tr>
+<tr>
+<td><strong>Cuenta Sueldo Express</strong></td>
+<td><span class="badge-tasa">4.00%</span></td>
+<td>S/ 0.00</td>
+<td>Descuentos exclusivos en restaurantes y cines.</td>
+<td>
+<button type="button" class="btn-tabla" data-pagina="contacto.html">
+Abrir Cuenta
+</button>
+</td>
+</tr>
+<tr>
+<td><strong>Tarjeta Gold Vino</strong></td>
+<td><span class="animar-tasa">TCEA: 38.5%</span></td>
+<td>S/ 10.00 (o S/ 0 con consumo)</td>
+<td>Acumulas 2X Puntos por cada compra.</td>
+<td>
+<button type="button" class="btn-tabla" data-pagina="contacto.html">
+Solicitar
+</button>
+</td>
+</tr>
+<tr>
+<td><strong>Préstamo Personal Digital</strong></td>
+<td><span class="animar-tasa">TCEA: 14.2%</span></td>
+<td>S/ 0.00</td>
+<td>Aprobación inmediata hasta S/ 30,000.</td>
+<td>
+<button type="button" class="btn-tabla" data-pagina="contacto.html">
+Simular
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- ========== FIN MAIN ========== -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM11-T3: Ficha Dinámica de Producto (Variables) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-productos-extra">
+<h2 class="titulo-funcion">📦 Ficha Dinámica de Producto</h2>
+<p class="subtitulo-funcion">Declaramos, inicializamos y mostramos variables del producto</p>
+<div class="panel-funcion">
+<div class="grupo-input-funcion">
+<label for="var-producto">Selecciona un producto:</label>
+<select id="var-producto">
+<option value="">-- Elige una opción --</option>
+<option value="ahorro">Cuenta Ahorro Fijo</option>
+<option value="sueldo">Cuenta Sueldo Express</option>
+<option value="gold">Tarjeta Gold Vino</option>
+<option value="prestamo">Préstamo Personal Digital</option>
+</select>
+</div>
+<button type="button" class="btn-funcion-bancaria" id="btn-mostrar-variables">
+🔍 Mostrar Variables
+</button>
+<div class="resultado-funcion" id="consola-variables"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM11-T3 -->
+<!-- ================================================================ -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM12-T2: Tasas de Interés (Arreglo 1D) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-productos-extra">
+<h2 class="titulo-funcion">📊 Tasas de Interés (Arreglo 1D)</h2>
+<p class="subtitulo-funcion">Visualización de un arreglo unidimensional de tasas TREA</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-cargar-tasas">
+📥 Cargar Tasas del Arreglo
+</button>
+<div class="resultado-funcion" id="lista-tasas"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM12-T2 -->
+<!-- ================================================================ -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T11: Productos Relacionados (nextElementSibling) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-productos-extra">
+<h2 class="titulo-funcion">🔗 Productos Relacionados</h2>
+<p class="subtitulo-funcion">Haz clic en un producto para ver alternativas relacionadas</p>
+<div class="panel-funcion">
+<p class="instruccion-funcion">👆 Haz clic en cualquier fila de la tabla de productos</p>
+<div class="resultado-funcion" id="resultado-t11"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T11 -->
+<!-- ================================================================ -->
+
+<!-- --- FOOTER --- -->
+<footer class="footer-principal">
+<div class="contenedor-footer">
+<!-- Columna 1 -->
+<div class="columna-footer">
+<h3>BancoDex</h3>
+<p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+</div>
+<!-- Columna 2 -->
+<div class="columna-footer">
+<h4>Navegación</h4>
+<ul>
+<li><button type="button" data-pagina="index.html">Inicio</button></li>
+<li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+<li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+</ul>
+</div>
+<!-- Columna 3 -->
+<div class="columna-footer">
+<h4>Contacto</h4>
+<ul>
+<li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+<li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+<li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+</ul>
+</div>
+<!-- Columna 4 -->
+<div class="columna-footer">
+<h4>Legal</h4>
+<ul>
+<li>
+<button type="button" data-pagina="contacto.html">
+Términos y Condiciones
+</button>
+</li>
+<li>
+<button type="button" data-pagina="contacto.html">
+Política de Privacidad
+</button>
+</li>
+</ul>
+</div>
+</div>
+<!-- Copyright -->
+<div class="copyright-footer">
+<p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+
+
+<!-- Ventana flotante de ayuda -->
+<button type="button" class="ayuda-flotante" id="abrir-ayuda"
+aria-expanded="false" aria-controls="ventana-ayuda">
+¿Necesitas ayuda?
+</button>
+<section class="ventana-ayuda" id="ventana-ayuda"
+role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+aria-label="Cerrar ventana">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p>¿Tienes dudas sobre tus productos o trámites?</p>
+<p id="datos-navegador"></p>
+<button type="button" class="btn-principal" data-pagina="contacto.html">
+Ir a Contacto
+</button>
+</section>
+
+<!-- Scripts del proyecto -->
+<script src="scrip.js"></script>
+<script src="sem11.js"></script>
+<script src="sem12.js"></script>
+<script src="sem13-grupo2.js"></script>
+<script src="clases-banco.js"></script>
+</body>
+</html>

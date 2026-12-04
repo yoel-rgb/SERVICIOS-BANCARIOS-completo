@@ -1,0 +1,244 @@
+
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="Css.css">
+    </head>
+    <body>
+        
+        <!--Menu de navegacion -->
+        <header class="header-principal">
+            <div class="contenedor-header">
+                <!-- Logo -->
+                <div class="logo">
+                    <button type="button" class="logo-boton" data-pagina="index.html"
+                            aria-label="Ir al inicio">
+                        <img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+                    </button>
+                </div>
+
+                <button type="button" class="boton-menu-movil"
+                        id="boton-menu-movil"
+                        aria-expanded="false"
+                        aria-controls="menu-principal">
+                    ☰ <span>Menú</span>
+                </button>
+
+                <!-- Menu de opciones -->
+                <nav class="menu-navegacion" id="menu-principal">
+                    <ul>
+                        <li><button type="button" class="boton-ruta activo"
+                                    data-pagina="index.html" aria-current="page">Inicio</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="productos.html">Productos &amp; Servicios</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="nosotros.html">Nosotros</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="blog.html">Blog Financiero</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="contacto.html">Contacto</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="agencias.html">Agencias</button></li>
+                    </ul>
+                </nav>
+
+                <!-- Botones de control e ingreso -->
+                <div class="botones-acceso">
+                    <button type="button" class="btn-secundario"
+                            data-pagina="contacto.html">Hazte Cliente</button>
+                    <button type="button" class="btn-principal"
+                            data-pagina="banca.html">Banca por Internet</button>
+                </div>
+            </div>
+        </header>
+        
+        
+        
+        <!-- BANNER NOTICIAS -->
+        <div class="barra-anuncios">
+            <marquee behavior="scroll" direction="left" scrollamount="6">
+               🏢 BancoDex: Transformando la banca tradicional en una experiencia 100% digital, transparente y segura para más de 100,000 clientes en todo el Perú.
+            </marquee>
+        </div>
+
+        <!-- BANNER SECUNDARIO -->
+        <section class="banner-pagina">
+            <div class="contenedor-banner-secundario">
+                <h1>Conoce Nuestra Historia</h1>
+                <p>Impulsando el crecimiento financiero de miles de personas y emp crecimiento financiero de miles de personas y empresas con confianza y transparencia.</p>
+            </div>
+        </section>
+        
+        <!-- Principal -->
+        <main class="contenedor-principal columna">
+
+            <!-- Historia -->
+            <section class="seccion-historia">
+                <h2>Transformando la banca tradicional</h2>
+                <p>Desde nuestros inicios, nos hemos enfocado en simplificar la relación de las personas con su dinero. Creemos en una banca transparente, sin letras chiquitas y impulsada por tecnología de vanguardia para brindarte la mejor experiencia digital.</p>
+            </section>
+
+            <!-- Misión y Visión -->
+            <section class="grid-mision-vision">
+                <div class="caja-mision">
+                    <h3>Nuestra Misión</h3>
+                    <p>Ofrecer soluciones financieras digitales accesibles, transparentes y eficientes que potencien la libertad económica de nuestros clientes.</p>
+                </div>
+                <div class="caja-vision">
+                    <h3>Nuestra Visión</h3>
+                    <p>Ser la plataforma financiera preferida y con mayor impacto positivo en la vida diaria de millones de usuarios en toda la región.</p>
+                </div>
+            </section>
+
+            <!-- Valores -->
+            <section class="seccion-valores">
+                 <!-- CSS Inline Styles -->
+                <h2 style="text-transform: uppercase; border-bottom: 3px solid #A32A2A; padding-bottom: 10px; display: inline-block;">Nuestros Valores</h2>
+                <div class="grid-valores">
+                    <div class="card-valor">
+                        <h4>Transparencia</h4>
+                        <p>Sin cobros ocultos ni términos confusos. Siempre claros desde el primer día.</p>
+                    </div>
+                    <div class="card-valor">
+                        <h4>Innovación</h4>
+                        <p>Evolucionamos continuamente nuestra tecnología para brindarte la máxima agilidad.</p>
+                    </div>
+                    <div class="card-valor">
+                        <h4>Seguridad</h4>
+                        <p>Protegemos tus activos e información con los más altos estándares y encriptación internacional.</p>
+                    </div>
+                </div>
+            </section>
+            
+          <!-- ================================================================ -->
+<!-- 🎓 SEM13-T7: Función bancaria "Ver detalle de valores" -->
+<!-- Navegación: título → párrafo hermano (nextElementSibling) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria">
+  <h2 class="titulo-funcion">📖 Detalle de Nuestros Valores</h2>
+  <p class="subtitulo-funcion">Haz clic en el nombre de un valor para ver su descripción completa</p>
+  
+  <div class="panel-funcion">
+    <p class="instruccion-funcion">👆 Haz clic en: Transparencia, Innovación o Seguridad</p>
+    <div class="resultado-funcion" id="resultado-t7"></div>
+  </div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T7 -->
+<!-- ================================================================ -->
+        </main>
+          <!-- ========== SECCIÓN AUDIO NOSOTROS ========== -->
+<section class="seccion-audio-nosotros">
+    <div class="tarjeta-audio">
+        
+        <!-- Ícono animado de ondas de sonido -->
+        <div class="icono-audio">
+            <div class="onda onda-1"></div>
+            <div class="onda onda-2"></div>
+            <div class="onda onda-3"></div>
+            <svg class="icono-altavoz" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            </svg>
+        </div>
+
+        <!-- Texto descriptivo -->
+        <div class="info-audio">
+            <span class="etiqueta-audio">🎧 Escúchanos</span>
+            <h3>Conoce la historia de BancoDex</h3>
+            <p>Descubre cómo transformamos la banca tradicional en una experiencia 100% digital, segura y cercana para miles de peruanos.</p>
+        </div>
+
+        <!-- Reproductor de audio -->
+        <div class="reproductor-audio">
+            <audio controls>
+                <source src="audio/WhatsApp%20Audio%202026-10-16%20at%2001.06.46.mpeg" type="audio/mpeg">
+            </audio>
+        </div>
+
+    </div>
+</section>
+<!-- ========== FIN SECCIÓN AUDIO ========== -->
+        
+         <!-- --- FOOTER --- -->
+        <footer class="footer-principal">
+            <div class="contenedor-footer">
+
+                <div class="columna-footer">
+                    <h3>BancoDex</h3>
+                    <p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+                </div>
+
+                <!-- Columna 2 -->
+                <div class="columna-footer">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><button type="button" data-pagina="index.html">Inicio</button></li>
+                        <li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+                        <li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+                        <li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3 -->
+                <div class="columna-footer">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+                        <li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+                        <li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4 -->
+                <div class="columna-footer">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li>
+                            <button type="button" data-pagina="contacto.html">
+                                Términos y Condiciones
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" data-pagina="contacto.html">
+                                Política de Privacidad
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            <!-- Copyright  -->
+            <div class="copyright-footer">
+                <p>&copy; 2026 MiBanco. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+         <!-- MEJORA TERCERA ENTREGA: ventana flotante de ayuda -->
+         <button type="button" class="ayuda-flotante" id="abrir-ayuda"
+                 aria-expanded="false" aria-controls="ventana-ayuda">
+             ¿Necesitas ayuda?
+         </button>
+
+         <section class="ventana-ayuda" id="ventana-ayuda"
+                  role="dialog" aria-labelledby="titulo-ayuda" hidden>
+             <button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+                     aria-label="Cerrar ventana">×</button>
+             <h2 id="titulo-ayuda">Atención al Cliente</h2>
+             <p>¿Tienes dudas sobre tus productos o trámites?</p>
+             <p id="datos-navegador"></p>
+             <button type="button" class="btn-principal" data-pagina="contacto.html">
+                 Ir a Contacto
+             </button>
+         </section>
+
+
+         <script src="scrip.js"></script>
+         <script src="sem13.js"></script>
+       <script src="sem13-grupo2.js"></script>
+        
+    </body>
+</html>

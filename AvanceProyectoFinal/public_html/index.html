@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<title>BancoDex</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+<!--Menu de navegacion -->
+<header class="header-principal">
+<div class="contenedor-header">
+<!-- Logo -->
+<div class="logo">
+<button type="button" class="logo-boton" data-pagina="index.html"
+aria-label="Ir al inicio">
+<img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+</button>
+</div>
+<button type="button" class="boton-menu-movil"
+id="boton-menu-movil"
+aria-expanded="false"
+aria-controls="menu-principal">
+☰ <span>Menú</span>
+</button>
+<!-- Menu de opciones -->
+<nav class="menu-navegacion" id="menu-principal">
+<ul>
+<li><button type="button" class="boton-ruta activo"
+data-pagina="index.html" aria-current="page">Inicio</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="productos.html">Productos &amp; Servicios</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="blog.html">Blog Financiero</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="contacto.html">Contacto</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="agencias.html">Agencias</button></li>
+</ul>
+</nav>
+<!-- Botones de control e ingreso -->
+<div class="botones-acceso">
+<button type="button" class="btn-secundario"
+data-pagina="contacto.html">Hazte Cliente</button>
+<button type="button" class="btn-principal"
+data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div>
+</header>
+<!-- Barra de noticias -->
+<div class="barra-anuncios">
+<marquee behavior="scroll" direction="left" scrollamount="6">
+<strong>Aviso Importante:</strong> Mantén tus claves seguras. Tu banco nunca te pedirá contraseñas por correo o llamada. | 🚀 ¡Pide tu Tarjeta 0% Membresía hoy mismo!
+</marquee>
+</div>
+<!-- Banner Promocion -->
+<section class="banner-hero">
+<div class="contenedor-banner">
+<!-- Caja de texto -->
+<div class="contenido-banner">
+<span class="badge-promocion" style="color: #A32A2A; font-weight: 800; letter-spacing: 1px;">Promoción Exclusiva</span>
+<h1>Gana una camioneta 0 Km o S/ 5,000</h1>
+<p>Acumula 1 opción por cada consumo de S/ 150 o más con tus Tarjetas del Banco.</p>
+<!-- Botones sorteo -->
+<div class="acciones-banner">
+<button type="button" class="btn-cta"
+data-pagina="promociones.html">
+Inscríbete Aquí
+</button>
+<button type="button" class="btn-link"
+data-pagina="transparencias.html">
+Ver Términos &rarr;
+</button>
+</div>
+</div>
+<!-- Imagen sorteo -->
+<div class="imagen-banner">
+<img src="Imagenes/Sorteo.jpg" alt="Promoción Camioneta">
+</div>
+</div>
+</section>
+<!-- ========== CARRUSEL OPCIONES ========== -->
+<section class="seccion-opciones">
+<div class="contenedor-titulo-ofertas">
+<h2 class="titulo-opciones badge-ofertas">
+<span class="texto-oferta">MAS OFERTAS</span>
+<span class="estrella-oferta">⭐</span>
+</h2>
+</div>
+<div class="carrusel">
+<input type="radio" name="slide" id="slide1" checked>
+<input type="radio" name="slide" id="slide2">
+<input type="radio" name="slide" id="slide3">
+<div class="carrusel-contenido">
+<div class="carrusel-item">
+<img src="Imagenes/1792131405.png" alt=""/>
+</div>
+<div class="carrusel-item">
+<img src="Imagenes/1792131409.png" alt=""/>
+</div>
+<div class="carrusel-item">
+<img src="Imagenes/1792131414.png" alt=""/>
+</div>
+</div>
+<label for="slide1" class="nav-btn prev-1">❮</label>
+<label for="slide2" class="nav-btn next-1">❯</label>
+<label for="slide2" class="nav-btn prev-2">❮</label>
+<label for="slide3" class="nav-btn next-2">❯</label>
+<label for="slide3" class="nav-btn prev-3">❮</label>
+<label for="slide1" class="nav-btn next-3">❯</label>
+<div class="carrusel-dots">
+<label for="slide1" class="dot"></label>
+<label for="slide2" class="dot"></label>
+<label for="slide3" class="dot"></label>
+</div>
+</div>
+</section>
+<!-- ========== FIN CARRUSEL ========== -->
+
+<!-- Servicios -->
+<main class="contenedor-principal">
+<!-- Productos destacados -->
+<section class="seccion-destacados">
+<h2>¿Qué productos necesitas hoy?</h2>
+<div class="grid-tarjetas">
+<!-- 1 -->
+<article class="card-producto">
+<img src="Imagenes/1.jpg" alt="Icono Préstamo">
+<h3>Un préstamo o crédito</h3>
+<p>Calcula tu cuota y solicítalo 100% digital sin papeleos.</p>
+<button type="button" class="enlace-card"
+data-pagina="productos.html">
+Solicitar aquí &rarr;
+</button>
+</article>
+<!-- 2 -->
+<article class="card-producto">
+<img src="Imagenes/2.jpg" alt="Icono Tarjeta">
+<h3>Una tarjeta de crédito o debito</h3>
+<p>Disfruta de 0% de membresía y cashback en tus compras.</p>
+<button type="button" class="enlace-card"
+data-pagina="tarjetas.html">
+Ver tarjetas &rarr;
+</button>
+</article>
+<!-- 3 -->
+<article class="card-producto">
+<img src="Imagenes/3.jpg" alt="Icono Ahorro">
+<h3>Una cuenta de ahorros</h3>
+<p>Abre tu cuenta sueldo y obtén descuentos exclusivos.</p>
+<button type="button" class="enlace-card"
+data-pagina="productos.html">
+Abrir cuenta &rarr;
+</button>
+</article>
+</div>
+</section>
+
+<!-- Barra Lateral (Simulador + Atención al Cliente) -->
+<aside class="barra-lateral">
+<div class="caja-lateral vino">
+<h3>Simulador de ahorro</h3>
+<p>Ingresa cuánto ahorrarías al mes para ver una proyección referencial.</p>
+<form id="form-simulador" class="form-busqueda-lateral">
+<label for="monto-ahorro">Ahorro mensual (S/):</label>
+<input type="number" id="monto-ahorro" min="10" step="10"
+placeholder="Ej. 150" required>
+<button type="submit" class="btn-buscar">Calcular</button>
+</form>
+<div id="resultado-ahorro" aria-live="polite"></div>
+</div>
+<div class="caja-lateral gris">
+<h4>Atención al Cliente</h4>
+<p>¿Tienes dudas con tus trámites o consultas generales?</p>
+<button type="button" class="enlace-bloque"
+data-pagina="contacto.html">
+Ir a Contacto &rarr;
+</button>
+</div>
+</aside>
+</main>
+<!-- ========== FIN MAIN (Productos + Barra Lateral) ========== -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T8: Función bancaria "Producto Destacado del Día" -->
+<!-- Navegación: firstElementChild del grid de tarjetas -->
+<!-- (Ubicada FUERA del main para no afectar el layout original) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria">
+<h2 class="titulo-funcion">⭐ Producto Destacado del Día</h2>
+<p class="subtitulo-funcion">Nuestro sistema resalta automáticamente el producto recomendado</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-producto-destacado">
+🎯 Mostrar Producto Destacado
+</button>
+<div class="resultado-funcion" id="resultado-t8"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T8 -->
+<!-- ================================================================ -->
+
+<!-- ========== SECCIÓN EXPLORA MÁS ========== -->
+<section class="seccion-explora">
+<div class="contenedor-explora">
+<h2>Explora más en BancoDEX</h2>
+<p class="subtitulo-centrado">Herramientas y recursos pensados para ti.</p>
+<div class="grid-explora">
+<button type="button" class="card-explora" data-pagina="seguridad.html">
+<span class="icono-explora">🛡️</span>
+<h4>Seguridad Digital</h4>
+<p>Protege tus datos y operaciones</p>
+</button>
+<button type="button" class="card-explora" data-pagina="preguntas-frecuentes.html">
+<span class="icono-explora">💬</span>
+<h4>Preguntas Frecuentes</h4>
+<p>Resolvemos tus dudas al instante</p>
+</button>
+<button type="button" class="card-explora" data-pagina="simuladores.html">
+<span class="icono-explora">🧮</span>
+<h4>Simuladores</h4>
+<p>Calcula y planifica tus finanzas</p>
+</button>
+<button type="button" class="card-explora" data-pagina="promociones.html">
+<span class="icono-explora">🎁</span>
+<h4>Promociones</h4>
+<p>Ofertas y beneficios del mes</p>
+</button>
+<button type="button" class="card-explora" data-pagina="requisitos.html">
+<span class="icono-explora">📋</span>
+<h4>Requisitos</h4>
+<p>Todo lo que necesitas saber</p>
+</button>
+<button type="button" class="card-explora" data-pagina="transparencias.html">
+<span class="icono-explora">⚖️</span>
+<h4>Transparencia</h4>
+<p>Tarifas y documentos oficiales</p>
+</button>
+    <button type="button" class="card-explora" data-pagina="gestion.html">
+  <span class="icono-explora">⚙️</span>
+  <h4>Gestión</h4>
+  <p>Administra productos del banco</p>
+</button>
+</div>
+</div>
+</section>
+<!-- ========== FIN SECCIÓN EXPLORA MÁS ========== -->
+
+<!-- --- FOOTER --- -->
+<footer class="footer-principal">
+<div class="contenedor-footer">
+<!-- Columna 1 -->
+<div class="columna-footer">
+<h3>BancoDex</h3>
+<p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+</div>
+<!-- Columna 2 -->
+<div class="columna-footer">
+<h4>Navegación</h4>
+<ul>
+<li><button type="button" data-pagina="index.html">Inicio</button></li>
+<li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+<li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+</ul>
+</div>
+<!-- Columna 3 -->
+<div class="columna-footer">
+<h4>Contacto</h4>
+<ul>
+<li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+<li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+<li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+</ul>
+</div>
+<!-- Columna 4 -->
+<div class="columna-footer">
+<h4>Legal</h4>
+<ul>
+<li>
+<button type="button" data-pagina="transparencias.html">
+Términos y Condiciones
+</button>
+</li>
+<li>
+<button type="button" data-pagina="transparencias.html">
+Política de Privacidad
+</button>
+</li>
+</ul>
+</div>
+<!-- Columna 5 (Recursos) -->
+<div class="columna-footer">
+<h4>Recursos</h4>
+<ul>
+<li><button type="button" data-pagina="seguridad.html">Seguridad</button></li>
+<li><button type="button" data-pagina="preguntas-frecuentes.html">Preguntas Frecuentes</button></li>
+<li><button type="button" data-pagina="simuladores.html">Simuladores</button></li>
+<li><button type="button" data-pagina="promociones.html">Promociones</button></li>
+</ul>
+</div>
+</div>
+<!-- Copyright -->
+<div class="copyright-footer">
+<p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<!-- MEJORA TERCERA ENTREGA: ventana flotante de ayuda -->
+<button type="button" class="ayuda-flotante" id="abrir-ayuda"
+aria-expanded="false" aria-controls="ventana-ayuda">
+¿Necesitas ayuda?
+</button>
+<section class="ventana-ayuda" id="ventana-ayuda"
+role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+aria-label="Cerrar ventana">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p>¿Tienes dudas sobre tus productos o trámites?</p>
+<p id="datos-navegador"></p>
+<button type="button" class="btn-principal" data-pagina="contacto.html">
+Ir a Contacto
+</button>
+</section>
+
+<!-- Scripts del proyecto -->
+<script src="scrip.js"></script>
+<script src="sem11.js"></script>
+<script src="sem12.js"></script>
+<script src="sem13-grupo2.js"></script>
+</body>
+</html>

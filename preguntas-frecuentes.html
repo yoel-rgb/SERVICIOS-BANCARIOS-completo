@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Preguntas Frecuentes | BancoDEX</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+<header class="header-principal"><div class="contenedor-header">
+<div class="logo"><button class="logo-boton" data-pagina="index.html"><img src="Imagenes/Logo.jpg" alt="Logo BancoDEX"></button></div>
+<button class="boton-menu-movil" id="boton-menu-movil" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+<nav class="menu-navegacion" id="menu-principal"><ul>
+<li><button class="boton-ruta" data-pagina="index.html">Inicio</button></li>
+<li><button class="boton-ruta" data-pagina="productos.html">Productos</button></li>
+<li><button class="boton-ruta" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button class="boton-ruta" data-pagina="blog.html">Blog</button></li>
+<li><button class="boton-ruta" data-pagina="contacto.html">Contacto</button></li>
+<li><button class="boton-ruta" data-pagina="agencias.html">Agencias</button></li>
+</ul></nav>
+<div class="botones-acceso">
+<button class="btn-secundario" data-pagina="contacto.html">Hazte Cliente</button>
+<button class="btn-principal" data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div></header>
+
+<div class="barra-anuncios"><marquee behavior="scroll" direction="left" scrollamount="6">
+💡 Encuentra respuestas rápidas a las consultas más comunes | Si tu duda no está aquí, contáctanos
+</marquee></div>
+
+<section class="banner-pagina"><div class="contenedor-banner-secundario">
+<span class="badge-seguridad">💬 Centro de Ayuda</span>
+<h1>Preguntas Frecuentes</h1>
+<p>Resolvemos tus dudas sobre cuentas, tarjetas, préstamos y banca digital.</p>
+</div></section>
+
+<main class="contenedor-principal columna">
+
+<!-- BUSCADOR -->
+<section class="buscador-faq">
+<div class="input-buscador-wrap">
+<span class="icono-buscador">🔍</span>
+<input type="text" id="buscador-faq" placeholder="Escribe tu duda... ej: ¿cómo abro una cuenta?">
+</div>
+<p class="texto-ayuda-buscador">Presiona Enter o escribe para filtrar las preguntas.</p>
+</section>
+
+<!-- CATEGORÍAS -->
+<section class="categorias-faq">
+<button class="chip-categoria activo" data-cat="todas">Todas</button>
+<button class="chip-categoria" data-cat="cuentas">Cuentas</button>
+<button class="chip-categoria" data-cat="tarjetas">Tarjetas</button>
+<button class="chip-categoria" data-cat="seguridad">Seguridad</button>
+<button class="chip-categoria" data-cat="prestamos">Préstamos</button>
+</section>
+
+<!-- ACORDEÓN -->
+<section class="seccion-destacados">
+<div class="acordeon-faq" id="acordeon-faq">
+
+<div class="faq-item" data-cat="cuentas">
+<button class="faq-pregunta">¿Cómo solicito una cuenta de ahorros? <span class="faq-icono">+</span></button>
+<div class="faq-respuesta"><p>Ingresa a <strong>Productos y Servicios</strong>, elige la cuenta que se ajuste a ti y sigue los pasos. Necesitas tu DNI vigente, un correo electrónico y un número de celular. El proceso es 100% digital y toma menos de 5 minutos.</p></div>
+</div>
+
+<div class="faq-item" data-cat="seguridad">
+<button class="faq-pregunta">¿Qué hago si olvidé mi clave de Banca por Internet? <span class="faq-icono">+</span></button>
+<div class="faq-respuesta"><p>En la pantalla de inicio de sesión haz clic en <strong>"¿Olvidaste tu clave?"</strong> y sigue las instrucciones. Nunca compartas tu clave con nadie, ni siquiera con personal del banco.</p></div>
+</div>
+
+<div class="faq-item" data-cat="tarjetas">
+<button class="faq-pregunta">¿Cómo bloqueo mi tarjeta por robo o pérdida? <span class="faq-icono">+</span></button>
+<div class="faq-respuesta"><p>Puedes bloquearla al instante desde la <strong>App BancoDEX</strong> o llamando a nuestra central <strong>(01) 619-1000</strong> disponible 24/7. También puedes desbloquearla tú mismo si la encuentras.</p></div>
+</div>
+
+<div class="faq-item" data-cat="prestamos">
+<button class="faq-pregunta">¿Cuáles son los requisitos para un préstamo personal? <span class="faq-icono">+</span></button>
+<div class="faq-respuesta"><p>Necesitas ser mayor de edad, contar con DNI vigente, tener ingresos demostrables y un historial crediticio aceptable. Puedes simular tu préstamo en la sección de <strong>Productos</strong>.</p></div>
+</div>
+
+<div class="faq-item" data-cat="seguridad">
+<button class="faq-pregunta">¿Cómo reporto una operación que no reconozco? <span class="faq-icono">+</span></button>
+<div class="faq-respuesta"><p>Comunícate inmediatamente con Atención al Cliente al <strong>(01) 619-1000</strong> o desde la App en la sección de <strong>Reportar movimiento</strong>. Tienes hasta 30 días para reclamar.</p></div>
+</div>
+
+<div class="faq-item" data-cat="cuentas">
+<button class="faq-pregunta">¿Dónde encuentro una agencia o cajero? <span class="faq-icono">+</span></button>
+<div class="faq-respuesta"><p>Visita la página de <strong>Agencias</strong> donde encontrarás el mapa interactivo con todas nuestras sedes y la red de cajeros aliados a nivel nacional.</p></div>
+</div>
+
+<div class="faq-item" data-cat="tarjetas">
+<button class="faq-pregunta">¿Qué beneficios tiene la Tarjeta Gold? <span class="faq-icono">+</span></button>
+<div class="faq-respuesta"><p>La Tarjeta Gold te ofrece <strong>0% de membresía</strong> consumiendo al mes, acumulación de puntos Dex, seguro de compras protegidas y hasta 36 cuotas fijas. Conoce más en la sección <strong>Tarjetas</strong>.</p></div>
+</div>
+
+<div class="faq-item" data-cat="cuentas">
+<button class="faq-pregunta">¿Mi dinero está seguro en BancoDEX? <span class="faq-icono">+</span></button>
+<div class="faq-respuesta"><p>Sí. Estamos regulados por la SBS y tus depósitos cuentan con el seguro del <strong>Fondo de Seguro de Depósitos (FSD)</strong>. Además usamos encriptación de nivel bancario internacional.</p></div>
+</div>
+
+</div>
+<p class="sin-resultados" id="sin-resultados" hidden>😕 No encontramos preguntas con ese término. Intenta con otras palabras.</p>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-faq">
+<h3>¿No encontraste tu respuesta?</h3>
+<p>Nuestro equipo está listo para ayudarte.</p>
+<div class="cta-botones">
+<button class="btn-principal" data-pagina="contacto.html">📞 Contactar ahora</button>
+<button class="btn-secundario" data-pagina="reclamaciones.html">📝 Libro de Reclamaciones</button>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T18: removeAttribute() - Limpiar filtros -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-faq-extra">
+<h2 class="titulo-funcion">🗑️ Limpiar Filtros (removeAttribute)</h2>
+<p class="subtitulo-funcion">Elimina atributos de los elementos de preguntas</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-agregar-filtro">
+🏷️ Agregar Filtro de Categoría
+</button>
+<button type="button" class="btn-funcion-bancaria" id="btn-limpiar-filtros">
+🧹 Limpiar Todos los Filtros
+</button>
+<div class="resultado-funcion" id="resultado-t18"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T18 -->
+<!-- ================================================================ -->
+</main>
+
+<footer class="footer-principal"><div class="contenedor-footer">
+<div class="columna-footer"><h3>BancoDex</h3><p>Tu tranquilidad financiera es nuestra prioridad.</p></div>
+<div class="columna-footer"><h4>Navegación</h4><ul>
+<li><button data-pagina="index.html">Inicio</button></li>
+<li><button data-pagina="productos.html">Productos</button></li>
+</ul></div>
+<div class="columna-footer"><h4>Contacto</h4><ul>
+<li><button data-pagina="contacto.html">Centro de Ayuda</button></li>
+</ul></div>
+</div>
+<div class="copyright-footer"><p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p></div>
+</footer>
+
+<button class="ayuda-flotante" id="abrir-ayuda" aria-expanded="false" aria-controls="ventana-ayuda">¿Necesitas ayuda?</button>
+<section class="ventana-ayuda" id="ventana-ayuda" role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button class="cerrar-ayuda" id="cerrar-ayuda" aria-label="Cerrar">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p id="datos-navegador"></p>
+<button class="btn-principal" data-pagina="contacto.html">Ir a Contacto</button>
+</section>
+<script src="scrip.js"></script>
+<script src="sem13-grupo3.js"></script>
+</body>
+</html>

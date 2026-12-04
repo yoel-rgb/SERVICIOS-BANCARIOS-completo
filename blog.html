@@ -1,0 +1,227 @@
+<html>
+    <head>
+        <title>Blog</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="Css.css">
+    </head>
+    <body>
+       
+        <!--Menu de navegacion -->
+        <header class="header-principal">
+            <div class="contenedor-header">
+                <!-- Logo -->
+                <div class="logo">
+                    <button type="button" class="logo-boton" data-pagina="index.html"
+                            aria-label="Ir al inicio">
+                        <img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+                    </button>
+                </div>
+
+                <button type="button" class="boton-menu-movil"
+                        id="boton-menu-movil"
+                        aria-expanded="false"
+                        aria-controls="menu-principal">
+                    ☰ <span>Menú</span>
+                </button>
+
+                <!-- Menu de opciones -->
+                <nav class="menu-navegacion" id="menu-principal">
+                    <ul>
+                        <li><button type="button" class="boton-ruta activo"
+                                    data-pagina="index.html" aria-current="page">Inicio</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="productos.html">Productos &amp; Servicios</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="nosotros.html">Nosotros</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="blog.html">Blog Financiero</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="contacto.html">Contacto</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="agencias.html">Agencias</button></li>
+                    </ul>
+                </nav>
+
+                <!-- Botones de control e ingreso -->
+                <div class="botones-acceso">
+                    <button type="button" class="btn-secundario"
+                            data-pagina="contacto.html">Hazte Cliente</button>
+                    <button type="button" class="btn-principal"
+                            data-pagina="banca.html">Banca por Internet</button>
+                </div>
+            </div>
+        </header>
+        
+        <!-- BANNER NOTICIAS -->
+        <div class="barra-anuncios">
+            <marquee behavior="scroll" direction="left" scrollamount="6">
+               💡 Blog de Educación Financiera: Aprende la regla 50/30/20, descubre cómo evitar fraudes de phishing y optimiza el rendimiento de tus ahorros este mes.
+            </marquee>
+        </div>
+
+        <!-- BANNER SECUNDARIO -->
+        <section class="banner-pagina">
+            <div class="contenedor-banner-secundario">
+                <h1>Blog de Educación Financiera</h1>
+                <p>Consejos, guías y estrategias para tomar el control de tus finanzas personales.</p>
+            </div>
+        </section>
+        
+        
+        <!-- Principal -->
+        <main class="contenedor-principal columna">
+            <section class="seccion-blog">
+                <h2>Artículos Destacados</h2>
+                <div class="grid-blog">
+
+                    <!-- 1 -->
+                    <article class="card-blog">
+                        <div class="imagen-blog">
+                            <img src="Imagenes/1.1.jpg" alt="Ahorro Inteligente">
+                        </div>
+                        <div class="contenido-blog">
+                            <span class="categoria-blog">Finanzas Personales</span>
+                            <h3>5 Claves para organizar tu presupuesto mensual</h3>
+                            <p>Descubre cómo aplicar la regla 50/30/20 para distribuir tus ingresos y ahorrar sin sacrificar tus gustos.</p>
+                            <button type="button" class="leer-mas" data-pagina="contacto.html">
+                                Leer artículo &rarr;
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 2 -->
+                    <article class="card-blog">
+                        <div class="imagen-blog">
+                            <img src="Imagenes/2.1.jpg" alt="Seguridad Digital">
+                        </div>
+                        <div class="contenido-blog">
+                            <span class="categoria-blog">Seguridad</span>
+                            <h3>Cómo evitar fraudes y phishing en tus banca móvil</h3>
+                            <p>Aprende a identificar correos sospechosos y proteger tus claves secretas en compras por internet.</p>
+                            <button type="button" class="leer-mas" data-pagina="contacto.html">
+                                Leer artículo &rarr;
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- 3 -->
+                    <article class="card-blog">
+                        <div class="imagen-blog">
+                            <img src="Imagenes/3.1.jpeg" alt="Inversión y TREA">
+                        </div>
+                        <div class="contenido-blog">
+                            <span class="categoria-blog">Inversiones</span>
+                            <h3>¿Qué es la TREA y cómo elegir un fondo a plazo?</h3>
+                            <p>Te explicamos de forma sencilla cómo calcular el rendimiento real de tus ahorros a largo plazo.</p>
+                            <button type="button" class="leer-mas" data-pagina="contacto.html">
+                                Leer artículo &rarr;
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+            
+            <!-- ================================================================ -->
+<!-- 🎓 SEM13-T9: Función bancaria "Última noticia publicada" -->
+<!-- Navegación: lastElementChild del grid del blog -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria">
+  <h2 class="titulo-funcion">📰 Última Noticia Publicada</h2>
+  <p class="subtitulo-funcion">Identificamos automáticamente el artículo más reciente</p>
+  
+  <div class="panel-funcion">
+    <button type="button" class="btn-funcion-bancaria" id="btn-ultima-noticia">
+      🆕 Mostrar Última Noticia
+    </button>
+    <div class="resultado-funcion" id="resultado-t9"></div>
+  </div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T9 -->
+<!-- ================================================================ -->
+           
+        </main>
+        
+        
+         <!-- --- FOOTER --- -->
+        <footer class="footer-principal">
+            <div class="contenedor-footer">
+
+                <div class="columna-footer">
+                    <h3>MiBanco</h3>
+                    <p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+                </div>
+
+                <!-- Columna 2 -->
+                <div class="columna-footer">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><button type="button" data-pagina="index.html">Inicio</button></li>
+                        <li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+                        <li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+                        <li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3 -->
+                <div class="columna-footer">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+                        <li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+                        <li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4 -->
+                <div class="columna-footer">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li>
+                            <button type="button" data-pagina="contacto.html">
+                                Términos y Condiciones
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" data-pagina="contacto.html">
+                                Política de Privacidad
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            <!-- Copyright  -->
+            <div class="copyright-footer">
+                <p>&copy; 2026 MiBanco. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+         
+         <!-- MEJORA TERCERA ENTREGA: ventana flotante de ayuda -->
+         <button type="button" class="ayuda-flotante" id="abrir-ayuda"
+                 aria-expanded="false" aria-controls="ventana-ayuda">
+             ¿Necesitas ayuda?
+         </button>
+
+         <section class="ventana-ayuda" id="ventana-ayuda"
+                  role="dialog" aria-labelledby="titulo-ayuda" hidden>
+             <button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+                     aria-label="Cerrar ventana">×</button>
+             <h2 id="titulo-ayuda">Atención al Cliente</h2>
+             <p>¿Tienes dudas sobre tus productos o trámites?</p>
+             <p id="datos-navegador"></p>
+             <button type="button" class="btn-principal" data-pagina="contacto.html">
+                 Ir a Contacto
+             </button>
+         </section>
+
+
+         <script src="scrip.js"></script>
+        <script src="sem13-grupo2.js"></script>
+
+        
+    </body>
+</html>

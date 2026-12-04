@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Banca por Internet - BancoDex</title>
+        <link rel="stylesheet" href="Css.css">
+    </head>
+    <body>
+
+        <!--Menu de navegacion -->
+        <header class="header-principal">
+            <div class="contenedor-header">
+                <!-- Logo -->
+                <div class="logo">
+                    <button type="button" class="logo-boton" data-pagina="index.html"
+                            aria-label="Ir al inicio">
+                        <img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+                    </button>
+                </div>
+
+                <button type="button" class="boton-menu-movil"
+                        id="boton-menu-movil"
+                        aria-expanded="false"
+                        aria-controls="menu-principal">
+                    ☰ <span>Menú</span>
+                </button>
+
+                <!-- Menu de opciones -->
+                <nav class="menu-navegacion" id="menu-principal">
+                    <ul>
+                        <li><button type="button" class="boton-ruta activo"
+                                    data-pagina="index.html" aria-current="page">Inicio</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="productos.html">Productos &amp; Servicios</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="nosotros.html">Nosotros</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="blog.html">Blog Financiero</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="contacto.html">Contacto</button></li>
+                        <li><button type="button" class="boton-ruta"
+                                    data-pagina="agencias.html">Agencias</button></li>
+                    </ul>
+                </nav>
+
+                <!-- Botones de control e ingreso -->
+                <div class="botones-acceso">
+                    <button type="button" class="btn-secundario"
+                            data-pagina="contacto.html">Hazte Cliente</button>
+                    <button type="button" class="btn-principal"
+                            data-pagina="banca.html">Banca por Internet</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- BANNER ANUNCIOS -->
+        <div class="barra-anuncios">
+            <marquee behavior="scroll" direction="left">
+                🔒 Seguridad Garantizada: Nunca te pediremos tus claves secretas ni tokens por correo o teléfono. Ingresa siempre a través de nuestra web oficial.
+            </marquee>
+        </div>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        
+        <main class="contenedor-principal">
+            <section class="seccion-destacados seccion-banca">
+                <h2>Acceso a tu Banca por Internet</h2>
+                <p>Gestiona tus cuentas, realiza transferencias y paga tus servicios desde un solo lugar.</p>
+
+                <div class="grid-banca">
+
+                    <!-- FORMULARIO DE INGRESO -->
+                    <div class="caja-login">
+                        <h3>Iniciar Sesión</h3>
+
+                        <form action="#" method="post" class="form-login">
+                            <label for="tipo-doc-login">Tipo de Documento:</label>
+                            <select id="tipo-doc-login" name="tipo-doc-login" required>
+                                <option value="dni">DNI</option>
+                                <option value="ce">Carnet de Extranjería</option>
+                                <option value="pasaporte">Pasaporte</option>
+                            </select>
+
+                            <label for="num-doc-login">Número de Documento / Tarjeta:</label>
+                            <input type="text" id="num-doc-login" name="num-doc-login" required placeholder="Ingresa tu documento">
+
+                            <label for="clave">Clave Web de 6 dígitos:</label>
+                            <input type="password" id="clave" name="clave" maxlength="6" required placeholder="******">
+
+                            <div class="enlace-olvido-contenedor">
+                                <a href="#" class="enlace-olvido">¿Olvidaste tu clave?</a>
+                            </div>
+
+                            <button type="submit" class="btn-primario btn-login">Ingresar a mi Cuenta</button>
+                        </form>
+                    </div>
+
+                    <!-- GUÍA EN VIDEO / SEGURIDAD -->
+                    <div class="caja-multimedia">
+                        <h3>¿Es tu primera vez ingresando?</h3>
+                        <p>Mira nuestro tutorial multimedia para aprender a configurar tu clave de seguridad y Token Digital.</p>
+
+                        <video controls width="100%" class="video-banca">
+                            <source src="Videos/video1.mp4" type="video/mp4">
+                            Tu navegador no soporta la reproducción de video.
+                        </video>
+
+                        <div class="alerta-seguridad">
+                            <p>
+                                <strong>Consejo de seguridad:</strong> Verifica siempre que la URL del navegador empiece por <code>https://</code> y muestre el candado de seguridad.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+              
+            <!-- ================================================================ -->
+<!-- 🎓 SEM11-T1-TIPOS-DATOS: Declaración e impresión de Tipos de Datos -->
+<!-- Boolean, Carácter y Numérico en contexto bancario -->
+<!-- ================================================================ -->
+<section class="seccion-semana11">
+  <h2 class="titulo-semana11">🎓 Panel de Datos del Cliente</h2>
+  <p class="subtitulo-semana11">Visualización de tipos de datos: Boolean, Carácter y Numérico</p>
+  
+  <div class="grid-datos-cliente">
+    <div class="card-dato">
+      <span class="tipo-dato">BOOLEAN</span>
+      <h4>¿Es Cliente VIP?</h4>
+      <p id="dato-boolean">--</p>
+    </div>
+    <div class="card-dato">
+      <span class="tipo-dato">CARÁCTER</span>
+      <h4>Tipo de Documento</h4>
+      <p id="dato-char">--</p>
+    </div>
+    <div class="card-dato">
+      <span class="tipo-dato">ENTERO</span>
+      <h4>Saldo de Cuenta</h4>
+      <p id="dato-int">--</p>
+    </div>
+    <div class="card-dato">
+      <span class="tipo-dato">DECIMAL</span>
+      <h4>Tasa de Interés</h4>
+      <p id="dato-double">--</p>
+    </div>
+  </div>
+  
+  <div class="contenedor-boton-semana11">
+    <button type="button" class="btn-semana11" id="btn-cargar-datos">
+      📊 Cargar Datos del Cliente
+    </button>
+    <button type="button" class="btn-semana11 btn-limpiar" id="btn-limpiar-datos">
+      🗑️ Limpiar
+    </button>
+  </div>
+  
+  <div id="consola-tipos-datos" class="consola-semana11" hidden></div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM11-T1-TIPOS-DATOS -->
+<!-- ================================================================ -->
+            <!-- ================================================================ -->
+<!-- 🎓 SEM13-G1: DOM BÁSICO (T1-T6) - Panel de Privacidad del Cliente -->
+<!-- ================================================================ -->
+<section class="seccion-privacidad-cliente">
+  <h2>🔒 Panel de Privacidad del Cliente</h2>
+  <p class="subtitulo-privacidad">Gestiona cómo se muestra tu información financiera</p>
+
+  <!-- Tarjeta de Estado de Cuenta (elemento que se manipulará con DOM) -->
+  <div class="estado-cuenta" id="estado-cuenta">
+    <div class="estado-cabecera">
+      <span class="etiqueta-cuenta">CUENTA DE AHORROS • ****4521</span>
+      <span class="estado-badge" id="estado-badge">● Activa</span>
+    </div>
+
+    <!-- T1: Párrafo de saludo -->
+    <p class="saludo-cliente" id="saludo-cliente">
+      Bienvenido de nuevo, Juan Pérez.
+    </p>
+
+    <!-- T3: Saldo (color dinámico) -->
+    <div class="saldo-contenedor">
+      <span class="saldo-etiqueta">Saldo disponible</span>
+      <span class="saldo-valor" id="saldo-valor">S/ 15,420.50</span>
+    </div>
+
+    <!-- T6: Detalle de transacción (visibility) -->
+    <div class="transaccion-detalle" id="transaccion-detalle">
+      <span class="trans-label">Última transacción:</span>
+      <span class="trans-valor">Pago servicios - S/ 250.00</span>
+    </div>
+  </div>
+
+  <!-- Controles de privacidad (botones tipo banco) -->
+  <div class="controles-privacidad">
+    <button type="button" class="btn-privacidad" id="btn-saludo">
+      🕐 Saludo por hora
+    </button>
+    <button type="button" class="btn-privacidad" id="btn-estado">
+      🚨 Alerta de seguridad
+    </button>
+    <button type="button" class="btn-privacidad" id="btn-saldo">
+      💰 Simular movimiento
+    </button>
+    <button type="button" class="btn-privacidad" id="btn-impresion">
+      🖨️ Modo recibo
+    </button>
+    <button type="button" class="btn-privacidad btn-ocultar" id="btn-ocultar-saldo">
+      👁️ Ocultar saldo
+    </button>
+    <button type="button" class="btn-privacidad btn-ocultar" id="btn-ocultar-trans">
+      🙈 Ocultar transacción
+    </button>
+    <button type="button" class="btn-privacidad btn-reset" id="btn-reset-privacidad">
+      🔄 Restaurar
+    </button>
+  </div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-G1 -->
+<!-- ================================================================ -->
+            <!-- ================================================================ -->
+<!-- 🎓 SEM13-T15: Contenido de botón seleccionado -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-banca-extra">
+<h2 class="titulo-funcion">🔐 Botón de Login - Contenido Dinámico</h2>
+<p class="subtitulo-funcion">Lee y modifica el texto del botón de ingreso</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-leer-contenido">
+📖 Leer Contenido del Botón
+</button>
+<button type="button" class="btn-funcion-bancaria" id="btn-cambiar-contenido">
+✏️ Cambiar Contenido
+</button>
+<div class="resultado-funcion" id="resultado-t15"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T15 -->
+<!-- ================================================================ -->
+        </main>
+
+        <!-- --- FOOTER --- -->
+        <footer class="footer-principal">
+            <div class="contenedor-footer">
+
+                <!-- Columna 1 -->
+                <div class="columna-footer">
+                    <h3>MiBanco</h3>
+                    <p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+                </div>
+
+                <!-- Columna 2 -->
+                <div class="columna-footer">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><button type="button" data-pagina="index.html">Inicio</button></li>
+                        <li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+                        <li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+                        <li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3 -->
+                <div class="columna-footer">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+                        <li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+                        <li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4 -->
+                <div class="columna-footer">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li>
+                            <button type="button" data-pagina="contacto.html">
+                                Términos y Condiciones
+                            </button>
+                        </li>
+
+                        <li>
+                            <button type="button" data-pagina="contacto.html">
+                                Política de Privacidad
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+
+            <!-- Copyright  -->
+            
+        </footer>
+        
+        <!-- MEJORA TERCERA ENTREGA: ventana flotante de ayuda -->
+        <button type="button" class="ayuda-flotante" id="abrir-ayuda"
+                aria-expanded="false" aria-controls="ventana-ayuda">
+            ¿Necesitas ayuda?
+        </button>
+
+        <section class="ventana-ayuda" id="ventana-ayuda"
+                 role="dialog" aria-labelledby="titulo-ayuda" hidden>
+            <button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+                    aria-label="Cerrar ventana">×</button>
+            <h2 id="titulo-ayuda">Atención al Cliente</h2>
+            <p>¿Tienes dudas sobre tus productos o trámites?</p>
+            <p id="datos-navegador"></p>
+            <button type="button" class="btn-principal" data-pagina="contacto.html">
+                Ir a Contacto
+            </button>
+        </section>
+
+
+        <script src="scrip.js"></script>
+         <script src="sem11.js"></script>
+           <script src="sem13.js"></script>
+           <script src="sem13-grupo3.js"></script>
+
+
+    </body>
+</html>

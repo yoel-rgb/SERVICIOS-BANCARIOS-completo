@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarjetas - BancoDex</title>
+<link rel="stylesheet" href="Css.css">
+</head>
+<body>
+<!-- ENCABEZADO Y MENÚ DE NAVEGACIÓN -->
+<header class="header-principal">
+<div class="contenedor-header">
+<!-- Logo -->
+<div class="logo">
+<button type="button" class="logo-boton" data-pagina="index.html"
+aria-label="Ir al inicio">
+<img src="Imagenes/Logo.jpg" alt="Logo BancoDex">
+</button>
+</div>
+<button type="button" class="boton-menu-movil"
+id="boton-menu-movil"
+aria-expanded="false"
+aria-controls="menu-principal">
+☰ <span>Menú</span>
+</button>
+<!-- Menu de opciones -->
+<nav class="menu-navegacion" id="menu-principal">
+<ul>
+<li><button type="button" class="boton-ruta"
+data-pagina="index.html">Inicio</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="productos.html">Productos &amp; Servicios</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="blog.html">Blog Financiero</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="contacto.html">Contacto</button></li>
+<li><button type="button" class="boton-ruta"
+data-pagina="agencias.html">Agencias</button></li>
+</ul>
+</nav>
+<!-- Botones de control e ingreso -->
+<div class="botones-acceso">
+<button type="button" class="btn-secundario"
+data-pagina="contacto.html">Hazte Cliente</button>
+<button type="button" class="btn-principal"
+data-pagina="banca.html">Banca por Internet</button>
+</div>
+</div>
+</header>
+<!-- BANNER NOTICIAS -->
+<div class="barra-anuncios">
+<marquee behavior="scroll" direction="left" scrollamount="6">
+💳 ¡Solicita tu Tarjeta de Crédito Black sin mantenimiento durante el primer año! | Cashback de hasta 5% en compras online.
+</marquee>
+</div>
+<!-- CONTENIDO PRINCIPAL -->
+<main class="contenedor-principal">
+<section class="seccion-destacados">
+<h2>Nuestras Tarjetas de Crédito y Débito</h2>
+<p>Diseñadas para adaptarse a tu estilo de vida con control total desde tu aplicación móvil.</p>
+<div class="grid-tarjetas">
+<!-- TARJETA DÉBITO -->
+<article class="card-producto">
+<h3>Tarjeta Débito Digital</h3>
+<p class="precio">S/ 0.00 Costo de emisión</p>
+<p>La tarjeta diaria para tus compras físicas y virtuales sin comisiones ocultas ni cobro de mantenimiento.</p>
+<ul>
+<li>Retiros ilimitados en red de cajeros</li>
+<li>Notificaciones instantáneas de consumo</li>
+<li>Bloqueo y desbloqueo desde la App</li>
+</ul>
+<a href="contacto.html" class="btn-card">Solicitar Débito</a>
+</article>
+<!-- TARJETA CRÉDITO GOLD -->
+<article class="card-producto">
+<h3>Tarjeta Crédito Gold</h3>
+<p class="precio">S/ 1,500 Límite inicial sug.</p>
+<p>Pensada para tus compras diarias y viajes, acumulando puntos Dex por cada dólar consumido.</p>
+<ul>
+<li>Sin membresía consumiendo al mes</li>
+<li>Seguro de compras protegidas</li>
+<li>Hasta 36 cuotas fijas</li>
+</ul>
+<a href="contacto.html" class="btn-card">Solicitar Gold</a>
+</article>
+<!-- TARJETA CRÉDITO BLACK -->
+<article class="card-producto">
+<h3>Tarjeta Crédito Black</h3>
+<p class="precio">S/ 8,000 Límite inicial sug.</p>
+<p>Máximos beneficios exclusivos, salones VIP en aeropuertos y atención preferencial 24/7.</p>
+<ul>
+<li>Acceso VIP a Salas Priority Pass</li>
+<li>Cashback del 5% en compras seleccionadas</li>
+<li>Asistencia internacional en viajes</li>
+</ul>
+<a href="contacto.html" class="btn-card">Solicitar Black</a>
+</article>
+</div>
+</section>
+</main>
+<!-- ========== FIN MAIN ========== -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM11-T5: ¿Calificas para una tarjeta? (IF-ELSE) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-tarjetas-extra">
+<h2 class="titulo-funcion">💳 ¿Calificas para una tarjeta? </h2>
+<p class="subtitulo-funcion">Estructura IF-ELSE: evalúa si tus ingresos cumplen el mínimo</p>
+<div class="panel-funcion">
+<div class="grupo-input-funcion">
+<label for="ingreso-cliente">Ingresa tus ingresos mensuales (S/):</label>
+<input type="number" id="ingreso-cliente" placeholder="Ej: 2500" min="0">
+</div>
+<button type="button" class="btn-funcion-bancaria" id="btn-verificar-else">
+🔎 Verificar Elegibilidad
+</button>
+<div class="resultado-funcion" id="resultado-else"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM11-T5 -->
+<!-- ================================================================ -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM12-T3: Matriz de Tarjetas (Arreglo 2D) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-tarjetas-extra">
+<h2 class="titulo-funcion">🗂️ Matriz de Tarjetas (Arreglo 2D)</h2>
+<p class="subtitulo-funcion">Filas: Tipos de tarjeta | Columnas: Límite y Cuotas</p>
+<div class="panel-funcion">
+<button type="button" class="btn-funcion-bancaria" id="btn-cargar-matriz">
+📥 Cargar Matriz de Tarjetas
+</button>
+<div class="resultado-funcion" id="tabla-matriz"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM12-T3 -->
+<!-- ================================================================ -->
+
+<!-- ================================================================ -->
+<!-- 🎓 SEM13-T10: Comparador de Tarjetas (nextElementSibling) -->
+<!-- ================================================================ -->
+<section class="seccion-funcion-bancaria seccion-tarjetas-extra">
+<h2 class="titulo-funcion">⚖️ Comparador de Tarjetas</h2>
+<p class="subtitulo-funcion">Haz clic en una tarjeta para compararla con la siguiente</p>
+<div class="panel-funcion">
+<p class="instruccion-funcion">👆 Haz clic en: Débito Digital, Gold o Black</p>
+<div class="resultado-funcion" id="resultado-t10"></div>
+</div>
+</section>
+<!-- ================================================================ -->
+<!-- 🎓 FIN SEM13-T10 -->
+<!-- ================================================================ -->
+
+<!-- ========== CARRUSEL DE TARJETAS ========== -->
+<section class="seccion-carrusel-tarjetas">
+<h2 class="titulo-carrusel-tarjetas">Nuestras Tarjetas</h2>
+<div class="carrusel-tarjetas">
+<input type="radio" name="tarjeta" id="tarjeta1" checked>
+<input type="radio" name="tarjeta" id="tarjeta2">
+<input type="radio" name="tarjeta" id="tarjeta3">
+<div class="carrusel-tarjetas-contenido">
+<div class="tarjeta-slide">
+<img src="Imagenes/1792129559.png" alt=""/>
+</div>
+<div class="tarjeta-slide">
+<img src="Imagenes/1792129564.png" alt=""/>
+</div>
+<div class="tarjeta-slide">
+<img src="Imagenes/1792129570.png" alt=""/>
+</div>
+</div>
+<!-- 3 Botones de navegación -->
+<div class="carrusel-tarjetas-botones">
+<label for="tarjeta1" class="btn-tarjeta">Débito</label>
+<label for="tarjeta2" class="btn-tarjeta">Gold</label>
+<label for="tarjeta3" class="btn-tarjeta">Black</label>
+</div>
+</div>
+</section>
+<!-- ========== FIN CARRUSEL DE TARJETAS ========== -->
+
+<!-- --- FOOTER --- -->
+<footer class="footer-principal">
+<div class="contenedor-footer">
+<!-- Columna 1 -->
+<div class="columna-footer">
+<h3>MiBanco</h3>
+<p>Tu tranquilidad financiera es nuestra prioridad. Soluciones ágiles y seguras.</p>
+</div>
+<!-- Columna 2 -->
+<div class="columna-footer">
+<h4>Navegación</h4>
+<ul>
+<li><button type="button" data-pagina="index.html">Inicio</button></li>
+<li><button type="button" data-pagina="productos.html">Productos & Servicios</button></li>
+<li><button type="button" data-pagina="nosotros.html">Nosotros</button></li>
+<li><button type="button" data-pagina="blog.html">Blog Financiero</button></li>
+</ul>
+</div>
+<!-- Columna 3 -->
+<div class="columna-footer">
+<h4>Contacto</h4>
+<ul>
+<li><button type="button" data-pagina="contacto.html">Centro de Ayuda</button></li>
+<li><button type="button" data-pagina="contacto.html">Banca por Teléfono</button></li>
+<li><button type="button" data-pagina="reclamaciones.html">Reclamos</button></li>
+</ul>
+</div>
+<!-- Columna 4 -->
+<div class="columna-footer">
+<h4>Legal</h4>
+<ul>
+<li>
+<button type="button" data-pagina="contacto.html">
+Términos y Condiciones
+</button>
+</li>
+<li>
+<button type="button" data-pagina="contacto.html">
+Política de Privacidad
+</button>
+</li>
+</ul>
+</div>
+</div>
+<!-- Copyright -->
+<div class="copyright-footer">
+<p>&copy; 2026 BancoDEX. Todos los derechos reservados.</p>
+</div>
+</footer>
+
+<!-- MEJORA TERCERA ENTREGA: ventana flotante de ayuda -->
+<button type="button" class="ayuda-flotante" id="abrir-ayuda"
+aria-expanded="false" aria-controls="ventana-ayuda">
+¿Necesitas ayuda?
+</button>
+<section class="ventana-ayuda" id="ventana-ayuda"
+role="dialog" aria-labelledby="titulo-ayuda" hidden>
+<button type="button" class="cerrar-ayuda" id="cerrar-ayuda"
+aria-label="Cerrar ventana">×</button>
+<h2 id="titulo-ayuda">Atención al Cliente</h2>
+<p>¿Tienes dudas sobre tus productos o trámites?</p>
+<p id="datos-navegador"></p>
+<button type="button" class="btn-principal" data-pagina="contacto.html">
+Ir a Contacto
+</button>
+</section>
+
+<!-- Scripts del proyecto -->
+<script src="scrip.js"></script>
+<script src="sem11.js"></script>
+<script src="sem12.js"></script>
+<script src="sem13-grupo2.js"></script>
+</body>
+</html>
